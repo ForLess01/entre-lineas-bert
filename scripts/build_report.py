@@ -75,7 +75,7 @@ def measured_section(summary, run, report):
         metric = context['test']['per_class'][label]
         lines.append(f"{title} & {metric['precision']:.3f} & {metric['recall']:.3f} & {metric['f1-score']:.3f} " + r'\\')
     lines += [r'\bottomrule\end{tabularx}',
-              f"Errores contextuales: {len(errors)}. Escenarios afectados: {len(error_groups)} ( {tex(', '.join(error_groups)) or 'ninguno'}). La clase incompleta alcanza exhaustividad {context['test']['per_class']['incomplete']['recall']:.3f}; eso no certifica que el límite de esa etiqueta sea válido fuera de la política construida.",
+              f"Errores contextuales: {len(errors)}. Escenarios afectados: {len(error_groups)} ({tex(', '.join(error_groups)) or 'ninguno'}). La clase incompleta alcanza exhaustividad {context['test']['per_class']['incomplete']['recall']:.3f}; eso no certifica que el límite de esa etiqueta sea válido fuera de la política construida.",
               r'\subsection*{Contrastes que exigen acertar ambos textos}']
     for name, title in [('with_context','Con contexto'), ('without_context','Sin contexto')]:
         item = summary['contrastive'][name]
@@ -131,7 +131,7 @@ def main():
         except ValueError as exc:
             raise SystemExit(str(exc)) from exc
         lines = measured_section(summary, args.run, report)
-        stem = 'informe_entre_lineas'
+        stem = 'Informe_BERT_Alfonte'
         status = r'Experimento controlado ejecutado; corpus construido'
     elif args.allow_partial:
         lines = [r'\subsection*{Estado observado: experimento pendiente}',

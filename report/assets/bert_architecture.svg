@@ -141,8 +141,8 @@ z
 " style="fill: #087f83; stroke: #087f83; stroke-width: 1.25; stroke-linecap: round"/>
    </g>
    <g id="text_5">
-    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(84.802922 195.337569)">12 cabezas por capa</text>
-    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(80.530031 212.47821)">FFN: 768 → 3072 → 768</text>
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(84.802922 190.890975)">12 cabezas por capa</text>
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(80.530031 206.934516)">FFN: 768 → 3072 → 768</text>
    </g>
    <g id="text_6">
     <text style="font-size: 11px; font-family: 'Montserrat'; fill: #193544" transform="translate(136.036384 227.875218)">[CLS] final → pooler → capa lineal de 3 salidas</text>

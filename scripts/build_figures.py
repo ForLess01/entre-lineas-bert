@@ -133,7 +133,7 @@ def render_bert_architecture(config, metadata, output):
     box(ax, .07, .43, .48, .17, f'Capas 1–{layers-fine}: congeladas\nAutoatención + red feed-forward\nPesos sin actualización', edge=MUTED, color='#F1F4F6')
     box(ax, .59, .43, .34, .17, f'Capas {layers-fine+1}–{layers}: ajustadas\nAutoatención + FFN\nGradiente activo', edge=TEAL)
     arrow(ax, (.5, .67), (.3, .61)); arrow(ax, (.56, .515), (.58, .515))
-    ax.text(.30, .345, f"{config['num_attention_heads']} cabezas por capa\nFFN: {config['hidden_size']} → {config['intermediate_size']} → {config['hidden_size']}", ha='center', va='center', fontsize=9, linespacing=1.5)
+    ax.text(.30, .362, f"{config['num_attention_heads']} cabezas por capa\nFFN: {config['hidden_size']} → {config['intermediate_size']} → {config['hidden_size']}", ha='center', va='center', fontsize=9, linespacing=1.4)
     box(ax, .30, .17, .63, .12, '[CLS] final → pooler → capa lineal de 3 salidas\nsoftmax: clara / ambigua / incompleta', fontsize=11)
     arrow(ax, (.76, .42), (.76, .30))
     ax.text(.16, .22, 'Pooler y cabeza\najustados', fontsize=9, color=TEAL, ha='center')
@@ -148,9 +148,9 @@ def render_group_split(rows, output):
     box(ax, .29, .77, .42, .16, f"{len(rows)} ejemplos · {len({r['group_id'] for r in rows})} escenarios\n6 variantes por escenario", fontsize=11)
     for i, (split, title, color) in enumerate([('train', 'Entrenamiento', TEAL), ('validation', 'Validación', AMBER), ('test', 'Prueba', MUTED)]):
         subset = [r for r in rows if r['split'] == split]; x = .03 + i * .33
-        box(ax, x, .23, .28, .36, f"{title}\n{len({r['group_id'] for r in subset})} escenarios\n{len(subset)} ejemplos\n{Counter(r['label'] for r in subset)['clear']} por clase", edge=color, fontsize=10)
-        arrow(ax, (.5, .75), (x + .14, .58), color)
-    ax.text(.5, .08, 'Las variantes de un escenario nunca cruzan particiones.\nLa separación no elimina plantillas compartidas ni valida las etiquetas.', ha='center', color=MUTED, fontsize=10, linespacing=1.6)
+        box(ax, x, .27, .28, .35, f"{title}\n{len({r['group_id'] for r in subset})} escenarios\n{len(subset)} ejemplos\n{Counter(r['label'] for r in subset)['clear']} por clase", edge=color, fontsize=10)
+        arrow(ax, (.5, .75), (x + .14, .635), color)
+    ax.text(.5, .10, 'Las variantes de un escenario nunca cruzan particiones.\nLa separación no elimina plantillas compartidas ni valida las etiquetas.', ha='center', va='center', color=MUTED, fontsize=9.5, linespacing=1.55)
     save(fig, output, 'group_split')
 
 

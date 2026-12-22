@@ -42,41 +42,41 @@ z
 " clip-path="url(#p7153d750fa)" style="fill: #edf4f5; stroke: #087f83; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
-    <path d="M 25.91568 160.37928 
-L 127.96272 160.37928 
-Q 138.00672 160.37928 138.00672 155.52828 
-L 138.00672 90.71892 
-Q 138.00672 85.86792 127.96272 85.86792 
-L 25.91568 85.86792 
-Q 15.87168 85.86792 15.87168 90.71892 
-L 15.87168 155.52828 
-Q 15.87168 160.37928 25.91568 160.37928 
+    <path d="M 25.91568 152.61768 
+L 127.96272 152.61768 
+Q 138.00672 152.61768 138.00672 147.76668 
+L 138.00672 84.89772 
+Q 138.00672 80.04672 127.96272 80.04672 
+L 25.91568 80.04672 
+Q 15.87168 80.04672 15.87168 84.89772 
+L 15.87168 147.76668 
+Q 15.87168 152.61768 25.91568 152.61768 
 z
 " clip-path="url(#p7153d750fa)" style="fill: #edf4f5; stroke: #087f83; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
-    <path d="M 158.49648 160.37928 
-L 260.54352 160.37928 
-Q 270.58752 160.37928 270.58752 155.52828 
-L 270.58752 90.71892 
-Q 270.58752 85.86792 260.54352 85.86792 
-L 158.49648 85.86792 
-Q 148.45248 85.86792 148.45248 90.71892 
-L 148.45248 155.52828 
-Q 148.45248 160.37928 158.49648 160.37928 
+    <path d="M 158.49648 152.61768 
+L 260.54352 152.61768 
+Q 270.58752 152.61768 270.58752 147.76668 
+L 270.58752 84.89772 
+Q 270.58752 80.04672 260.54352 80.04672 
+L 158.49648 80.04672 
+Q 148.45248 80.04672 148.45248 84.89772 
+L 148.45248 147.76668 
+Q 148.45248 152.61768 158.49648 152.61768 
 z
 " clip-path="url(#p7153d750fa)" style="fill: #edf4f5; stroke: #9a581b; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
-    <path d="M 291.07728 160.37928 
-L 393.12432 160.37928 
-Q 403.16832 160.37928 403.16832 155.52828 
-L 403.16832 90.71892 
-Q 403.16832 85.86792 393.12432 85.86792 
-L 291.07728 85.86792 
-Q 281.03328 85.86792 281.03328 90.71892 
-L 281.03328 155.52828 
-Q 281.03328 160.37928 291.07728 160.37928 
+    <path d="M 291.07728 152.61768 
+L 393.12432 152.61768 
+Q 403.16832 152.61768 403.16832 147.76668 
+L 403.16832 84.89772 
+Q 403.16832 80.04672 393.12432 80.04672 
+L 291.07728 80.04672 
+Q 281.03328 80.04672 281.03328 84.89772 
+L 281.03328 147.76668 
+Q 281.03328 152.61768 291.07728 152.61768 
 z
 " clip-path="url(#p7153d750fa)" style="fill: #edf4f5; stroke: #617482; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
@@ -85,56 +85,56 @@ z
     <text style="font-size: 11px; font-family: 'Montserrat'; fill: #193544" transform="translate(141.136094 50.816578)">6 variantes por escenario</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(38.758731 99.381256)">Entrenamiento</text>
-    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(42.53295 117.661569)">40 escenarios</text>
-    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(43.25795 134.980944)">240 ejemplos</text>
-    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(46.753262 153.290944)">80 por clase</text>
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(38.758731 92.589856)">Entrenamiento</text>
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(42.53295 110.870169)">40 escenarios</text>
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(43.25795 128.189544)">240 ejemplos</text>
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(46.753262 146.499544)">80 por clase</text>
    </g>
    <g id="patch_6">
-    <path d="M 207.581944 57.632198 
-Q 143.231382 73.642957 80.237016 89.316286 
+    <path d="M 207.549576 57.481641 
+Q 143.230901 68.307081 80.290385 78.900564 
 " style="fill: none; stroke: #087f83; stroke-width: 1.25; stroke-linecap: round"/>
-    <path d="M 85.474473 90.486349 
-L 80.237016 89.316286 
-L 84.31554 85.828358 
+    <path d="M 85.422149 80.470596 
+L 80.290385 78.900564 
+L 84.625469 75.737172 
 z
 " style="fill: #087f83; stroke: #087f83; stroke-width: 1.25; stroke-linecap: round"/>
    </g>
    <g id="text_3">
-    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(183.684062 99.381256)">Validación</text>
-    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(176.61375 117.661569)">10 escenarios</text>
-    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(178.823125 134.980944)">60 ejemplos</text>
-    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(179.694219 153.290944)">20 por clase</text>
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(183.684062 92.589856)">Validación</text>
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(176.61375 110.870169)">10 escenarios</text>
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(178.823125 128.189544)">60 ejemplos</text>
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(179.694219 146.499544)">20 por clase</text>
    </g>
    <g id="patch_7">
-    <path d="M 209.52 59.151274 
-Q 209.52 73.643589 209.52 86.738361 
+    <path d="M 209.52 59.152103 
+Q 209.52 68.309092 209.52 76.068538 
 " style="fill: none; stroke: #9a581b; stroke-width: 1.25; stroke-linecap: round"/>
-    <path d="M 211.92 81.938361 
-L 209.52 86.738361 
-L 207.12 81.938361 
+    <path d="M 211.92 71.268538 
+L 209.52 76.068538 
+L 207.12 71.268538 
 z
 " style="fill: #9a581b; stroke: #9a581b; stroke-width: 1.25; stroke-linecap: round"/>
    </g>
    <g id="text_4">
-    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(323.910956 99.381256)">Prueba</text>
-    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(309.19455 117.661569)">10 escenarios</text>
-    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(311.403925 134.980944)">60 ejemplos</text>
-    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(312.275019 153.290944)">20 por clase</text>
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(323.910956 92.589856)">Prueba</text>
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(309.19455 110.870169)">10 escenarios</text>
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(311.403925 128.189544)">60 ejemplos</text>
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(312.275019 146.499544)">20 por clase</text>
    </g>
    <g id="patch_8">
-    <path d="M 211.458056 57.632198 
-Q 275.808618 73.642957 338.802984 89.316286 
+    <path d="M 211.490424 57.481641 
+Q 275.809099 68.307081 338.749615 78.900564 
 " style="fill: none; stroke: #617482; stroke-width: 1.25; stroke-linecap: round"/>
-    <path d="M 334.72446 85.828358 
-L 338.802984 89.316286 
-L 333.565527 90.486349 
+    <path d="M 334.414531 75.737172 
+L 338.749615 78.900564 
+L 333.617851 80.470596 
 z
 " style="fill: #617482; stroke: #617482; stroke-width: 1.25; stroke-linecap: round"/>
    </g>
    <g id="text_5">
-    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #617482" transform="translate(70.266094 167.6528)">Las variantes de un escenario nunca cruzan particiones.</text>
-    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #617482" transform="translate(34.423125 187.1568)">La separación no elimina plantillas compartidas ni valida las etiquetas.</text>
+    <text style="font-size: 9.5px; font-family: 'Montserrat'; fill: #617482" transform="translate(77.228789 176.903964)">Las variantes de un escenario nunca cruzan particiones.</text>
+    <text style="font-size: 9.5px; font-family: 'Montserrat'; fill: #617482" transform="translate(43.177969 194.853739)">La separación no elimina plantillas compartidas ni valida las etiquetas.</text>
    </g>
   </g>
  </g>

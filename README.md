@@ -48,7 +48,7 @@ python -m entre_lineas train --offline --output results/replication --device aut
 python scripts/build_report.py --run results/replication
 ```
 
-Use a new output folder, not the completed `results/experiment`. Rebuild the distributed corpus only for an intentional audit with `python scripts/build_corpus.py`; its expected hash is in the manifest. The compiled Spanish report is `report/informe_entre_lineas.pdf`.
+Use a new output folder, not the completed `results/experiment`. Rebuild the distributed corpus only for an intentional audit with `python scripts/build_corpus.py`; its expected hash is in the manifest. The compiled Spanish report is `report/Informe_BERT_Alfonte.pdf`.
 
 The first full experiment needs public model downloads from Hugging Face and package downloads from PyPI; no API key or remote training is used. Expect GB-scale storage for packages and two complete checkpoints. Training adjusts the **last two BETO encoder layers, pooler and classification head**, not all pretrained parameters. There is no silent substitution with a different architecture or randomly initialized model when downloads fail. Run `--help` on any subcommand for supported options.
 
@@ -79,7 +79,7 @@ Public model files default to the project-local `.cache/huggingface`; authentica
 - `scripts/`: corpus builder, Hugging Face downloader, figure generator and LaTeX/PDF report builder.
 - `tests/`: deterministic boundaries, figure/report integrity checks and offline miniature-model integration tests.
 - `results/`: frozen experiment metrics, predictions, run configuration and CLI prediction logs (excluding binary model weights).
-- `report/`: Spanish LaTeX report source, vector/PNG figures, embedded fonts and compiled PDF (`informe_entre_lineas.pdf`).
+- `report/`: Spanish LaTeX report source, vector/PNG figures, embedded fonts and compiled PDF (`Informe_BERT_Alfonte.pdf`).
 
 ## Research basis
 
