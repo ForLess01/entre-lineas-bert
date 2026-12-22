@@ -1,0 +1,75 @@
+{
+  "base_model": "dccuchile/bert-base-spanish-wwm-cased",
+  "resolved_revision": "c4d86612f51b4f46759c8390d1798c2febe71b93",
+  "condition": "with_context",
+  "seed": 42,
+  "max_length": 128,
+  "train_layers": 2,
+  "epochs_requested": 5,
+  "learning_rate": 5e-05,
+  "batch_size": 8,
+  "parameters": 109853187,
+  "trainable_parameters": 14768643,
+  "truncated_examples": {
+    "train": 0,
+    "validation": 0,
+    "test": 0
+  },
+  "best_epoch": 5,
+  "elapsed_seconds": 55.51,
+  "test": {
+    "accuracy": 0.9666666666666667,
+    "macro_f1": 0.9666666666666667,
+    "confusion_matrix": [
+      [
+        19,
+        1,
+        0
+      ],
+      [
+        1,
+        19,
+        0
+      ],
+      [
+        0,
+        0,
+        20
+      ]
+    ],
+    "per_class": {
+      "clear": {
+        "precision": 0.95,
+        "recall": 0.95,
+        "f1-score": 0.95,
+        "support": 20.0
+      },
+      "ambiguous": {
+        "precision": 0.95,
+        "recall": 0.95,
+        "f1-score": 0.95,
+        "support": 20.0
+      },
+      "incomplete": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 20.0
+      },
+      "accuracy": 0.9666666666666667,
+      "macro avg": {
+        "precision": 0.9666666666666667,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.9666666666666667,
+        "support": 60.0
+      },
+      "weighted avg": {
+        "precision": 0.9666666666666667,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.9666666666666667,
+        "support": 60.0
+      }
+    },
+    "loss": 0.04921501859013612
+  }
+}

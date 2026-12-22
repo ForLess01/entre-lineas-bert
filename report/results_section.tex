@@ -1,0 +1,113 @@
+\newcommand{\measuredconclusion}{En la prueba construida, BETO con contexto obtuvo mayor F1 macro que BETO sin contexto. También superó a la referencia léxica contextual.}
+
+\section{Resultados: comparación contextual}
+
+\note{\textbf{58 de 60 ejemplos correctos con contexto.} El F1 macro observado es 0.967, frente a 0.394 sin contexto. Son 60 ejemplos construidos de 10 escenarios, no una prueba con tareas universitarias auténticas.}
+
+La Figura~\ref{fig:comparison} compara las cuatro condiciones. En la prueba construida, BETO con contexto obtuvo mayor F1 macro que BETO sin contexto. También superó a la referencia léxica contextual. La comparación no demuestra comprensión irrestricta ni elimina posibles atajos del corpus.
+
+\researchfigure{model_comparison}{Comparación sobre la misma prueba. Las alturas y etiquetas se reconstruyen desde las métricas guardadas. No se añaden intervalos inventados al F1.}{fig:comparison}{1.0}
+
+\subsection*{Selección y costo registrados}
+
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule Condición & Época elegida & Duración (s) \\\midrule
+
+Con contexto & 5 de 5 & 55.51 \\
+
+Sin contexto & 4 de 5 & 57.56 \\
+
+\bottomrule\end{tabularx}
+
+Ambos ajustes usan 14,768,643 parámetros entrenables de 109,853,187 totales. Dispositivo registrado: cpu. El registro conserva el recuento de recortes por partición y la misma revisión de pesos.
+
+{\footnotesize Revisión: \texttt{c4d86612f51b4f46759c8390d1798c2febe71b93}.}
+
+\subsection*{Un techo impuesto por el diseño}
+
+Cualquier predictor determinista que reciba solo la instrucción tiene un techo de exactitud de 0.500 en esta prueba: se conservaron instrucciones iguales con etiquetas diferentes al cambiar el contexto. BETO sin contexto llega a 0.483. Por eso la ablación prueba una dependencia informativa diseñada, no equivale a demostrar por sí sola razonamiento general.
+
+\newpage\section{Dónde acierta y dónde falla}
+
+Las filas de la Figura~\ref{fig:confusions} representan la referencia y las columnas la predicción. Cada fila contiene veinte ejemplos. El color y la anotación muestran tanto el número como el porcentaje dentro de la clase.
+
+\researchfigure{confusion_matrices}{Matrices de confusión con conteos y porcentajes por fila. Texto blanco en celdas oscuras y la misma escala en las dos condiciones para facilitar una comparación fiel.}{fig:confusions}{1.0}
+
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}\toprule Clase contextual & Precisión & Exhaustividad & F1 \\\midrule
+
+Clara & 0.950 & 0.950 & 0.950 \\
+
+Ambigua & 0.950 & 0.950 & 0.950 \\
+
+Incompleta & 1.000 & 1.000 & 1.000 \\
+
+\bottomrule\end{tabularx}
+
+Errores contextuales: 2. Escenarios afectados: 1 ( S002). La clase incompleta alcanza exhaustividad 1.000; eso no certifica que el límite de esa etiqueta sea válido fuera de la política construida.
+
+\subsection*{Contrastes que exigen acertar ambos textos}
+
+Con contexto: 74 de 80 pares con ambas predicciones correctas (0.925).
+
+Sin contexto: 0 de 80 pares con ambas predicciones correctas (0.000).
+
+Los ochenta pares comparten diez escenarios y no son ochenta observaciones independientes. El intervalo descriptivo del 95\% para la diferencia de exactitud (con menos sin contexto), con 2,000 remuestreos de escenarios, es [0.400, 0.550]. No es un intervalo del F1 ni mide transferencia a otras instituciones.
+
+\newpage\section{Aprendizaje y diversidad efectiva}
+
+La Figura~\ref{fig:learning} muestra entrenamiento y validación, no la prueba. Los círculos exteriores identifican las épocas elegidas por validación: 5 con contexto y 4 sin él.
+
+\researchfigure{learning_curves}{Historial real de cinco épocas por condición. La época seleccionada se marca sin utilizar los resultados de prueba para escoger pesos.}{fig:learning}{1.0}
+
+\researchfigure{scenario_diagnostic}{Diagnóstico por familia: seis variantes correlacionadas por fila. La anotación se reconstruye a partir de los aciertos y errores de cada grupo; no equivale a probar cursos o instituciones diferentes.}{fig:scenarios}{1.0}
+
+\newpage\section{Confianza: puntuación no significa certeza}
+
+Una salida softmax puede ser alta y equivocada. La Figura~\ref{fig:confidence} examina las probabilidades guardadas sin recalibrar, reentrenar ni seleccionar nuevos umbrales.
+
+\researchfigure{confidence_diagnostic}{Diagnóstico descriptivo del BETO contextual. Izquierda: bins de confianza de ancho 0.2; los vacíos no se grafican y cada punto indica su tamaño. Derecha: distribución de aciertos y errores en diez intervalos. No valida calibración en población real.}{fig:confidence}{1.0}
+
+\subsection*{Definiciones reproducibles}
+
+Para $N$ ejemplos y tres clases, el Brier multiclase es $\frac{1}{N}\sum_i\sum_{k=1}^{3}(p_{ik}-y_{ik})^2$. No se divide entre el número de clases. El error de calibración esperado descriptivo es
+
+\[\mathrm{ECE}=\sum_{b=1}^{5}\frac{n_b}{N}\left|\mathrm{exactitud}_b-\overline{\max_k p_k}_b\right|.\]
+
+Los bins son $[j/5,(j+1)/5)$; el último incluye 1. Los bins vacíos aportan cero. Con tan pocos errores, estas medidas son muy sensibles a la partición y al estilo de construcción.
+
+\begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule Condición & Brier (menor es mejor) & ECE descriptivo \\\midrule
+
+Con contexto & 0.0348 & 0.0207 \\
+
+Sin contexto & 0.5757 & 0.0263 \\
+
+\bottomrule\end{tabularx}
+
+El ECE pequeño no prueba utilidad: la condición sin contexto tiene una exactitud baja y también un ECE bajo. Una probabilidad puede estar cerca de una tasa de acierto mediocre; discriminación y calibración no son lo mismo.
+
+\newpage\section{Análisis de casos y evidencia de ejecución}
+
+\subsection*{Un escenario que el modelo no resolvió}
+
+Se conservan hasta dos fallos de la ejecución seleccionada, con texto, referencia y puntuación reales. Si comparten escenario, no deben contarse como problemas independientes:
+
+\casebox{S002-01 · referencia ambigua / predicción clara}{Documente los errores del sistema señalado. Contexto: El clasificador y el analizador aparecen señalados como sistemas que produjeron errores durante la prueba. Puntuación máxima: 0.842.}
+
+\casebox{S002-05 · referencia clara / predicción ambigua}{Documente los errores del sistema señalado. Contexto: La documentación de errores debe referirse solo al clasificador, aunque se contraste con el analizador. Puntuación máxima: 0.462.}
+
+Estos fallos permanecen en la entrega y en el cálculo de métricas. No se cambiaron las etiquetas para eliminarlos. Sus posibles causas requieren inspección adicional; el ejemplo no demuestra por sí solo qué representación interna produjo la decisión.
+
+\subsection*{Inferencia real, no salida de una maqueta}
+
+El registro \texttt{results/prediction-demo.txt} conserva comando y salida completos del caso S002-01. La interfaz pública carga el checkpoint local y devuelve la clase clara, aunque la referencia construida es ambigua. Se conserva ese error en vez de mostrar solo casos favorables.
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,frame=single]
+
+python -m entre_lineas predict --checkpoint results/experiment/with_context/checkpoint --instruction "Documente los errores del sistema señalado." --context "El clasificador y el analizador aparecen señalados como sistemas que produjeron errores durante la prueba." --device cpu --explain
+
+\end{Verbatim}
+
+\subsection*{Lo que la sensibilidad sí permite afirmar}
+
+En S002-03, el modelo predice incompleta y el enmascaramiento señala «sistema señalado». La puntuación disminuye solo $3.86\times10^{-5}$. Es una señal muy débil: no constituye una explicación lingüística fiable ni una evaluación de localización de fragmentos. Las posiciones del texto fueron comprobadas en la ejecución real.
+
+\note{\textbf{Sin filtración de anotaciones.} Las justificaciones, correcciones, fragmentos de referencia y etiquetas nunca entran al tokenizador. Para una consigna nueva, el sistema no dispone de una corrección humana de antemano.}

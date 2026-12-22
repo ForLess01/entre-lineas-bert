@@ -1,0 +1,662 @@
+[
+  {
+    "id": "S002-01",
+    "group_id": "S002",
+    "gold": "ambiguous",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.8419947624206543,
+      "ambiguous": 0.15781718492507935,
+      "incomplete": 0.00018798884411808103
+    }
+  },
+  {
+    "id": "S002-02",
+    "group_id": "S002",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.015207071788609028,
+      "ambiguous": 0.9846738576889038,
+      "incomplete": 0.00011906863073818386
+    }
+  },
+  {
+    "id": "S002-03",
+    "group_id": "S002",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 0.00022691817139275372,
+      "ambiguous": 7.862413622206077e-05,
+      "incomplete": 0.9996944665908813
+    }
+  },
+  {
+    "id": "S002-04",
+    "group_id": "S002",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 6.471410597441718e-05,
+      "ambiguous": 0.00018571404507383704,
+      "incomplete": 0.9997496008872986
+    }
+  },
+  {
+    "id": "S002-05",
+    "group_id": "S002",
+    "gold": "clear",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.3520420789718628,
+      "ambiguous": 0.4619870185852051,
+      "incomplete": 0.18597085773944855
+    }
+  },
+  {
+    "id": "S002-06",
+    "group_id": "S002",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.9997326731681824,
+      "ambiguous": 9.175504965241998e-05,
+      "incomplete": 0.00017555075464770198
+    }
+  },
+  {
+    "id": "S007-01",
+    "group_id": "S007",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.0020486332941800356,
+      "ambiguous": 0.9978150129318237,
+      "incomplete": 0.00013627189036924392
+    }
+  },
+  {
+    "id": "S007-02",
+    "group_id": "S007",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.0010010802652686834,
+      "ambiguous": 0.9988760352134705,
+      "incomplete": 0.00012285048433113843
+    }
+  },
+  {
+    "id": "S007-03",
+    "group_id": "S007",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 0.000353685871232301,
+      "ambiguous": 0.0005202927277423441,
+      "incomplete": 0.9991260170936584
+    }
+  },
+  {
+    "id": "S007-04",
+    "group_id": "S007",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 0.000186229677638039,
+      "ambiguous": 0.0004145559505559504,
+      "incomplete": 0.9993991851806641
+    }
+  },
+  {
+    "id": "S007-05",
+    "group_id": "S007",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.9997357726097107,
+      "ambiguous": 0.00013113071327097714,
+      "incomplete": 0.00013309833593666553
+    }
+  },
+  {
+    "id": "S007-06",
+    "group_id": "S007",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.9995725750923157,
+      "ambiguous": 9.794727520784363e-05,
+      "incomplete": 0.00032952765468508005
+    }
+  },
+  {
+    "id": "S008-01",
+    "group_id": "S008",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.0006676205084659159,
+      "ambiguous": 0.9992243051528931,
+      "incomplete": 0.00010805075726239011
+    }
+  },
+  {
+    "id": "S008-02",
+    "group_id": "S008",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.00012343708658590913,
+      "ambiguous": 0.9997299313545227,
+      "incomplete": 0.00014663395995739847
+    }
+  },
+  {
+    "id": "S008-03",
+    "group_id": "S008",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 0.0009086446953006089,
+      "ambiguous": 0.00011818100756499916,
+      "incomplete": 0.9989732503890991
+    }
+  },
+  {
+    "id": "S008-04",
+    "group_id": "S008",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 0.00012150686961831525,
+      "ambiguous": 0.00015749789599794894,
+      "incomplete": 0.9997209906578064
+    }
+  },
+  {
+    "id": "S008-05",
+    "group_id": "S008",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.9997567534446716,
+      "ambiguous": 0.0001629874896025285,
+      "incomplete": 8.017481013666838e-05
+    }
+  },
+  {
+    "id": "S008-06",
+    "group_id": "S008",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.999727189540863,
+      "ambiguous": 0.0001433939760318026,
+      "incomplete": 0.00012936763232573867
+    }
+  },
+  {
+    "id": "S009-01",
+    "group_id": "S009",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.0005015593487769365,
+      "ambiguous": 0.9994530081748962,
+      "incomplete": 4.537093991530128e-05
+    }
+  },
+  {
+    "id": "S009-02",
+    "group_id": "S009",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.0002525261079426855,
+      "ambiguous": 0.9996964931488037,
+      "incomplete": 5.106343814986758e-05
+    }
+  },
+  {
+    "id": "S009-03",
+    "group_id": "S009",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 0.0013584261760115623,
+      "ambiguous": 0.00441399123519659,
+      "incomplete": 0.9942275285720825
+    }
+  },
+  {
+    "id": "S009-04",
+    "group_id": "S009",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 0.00012141336628701538,
+      "ambiguous": 0.007900741882622242,
+      "incomplete": 0.9919778108596802
+    }
+  },
+  {
+    "id": "S009-05",
+    "group_id": "S009",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.9997928738594055,
+      "ambiguous": 0.00012548286758828908,
+      "incomplete": 8.162825542967767e-05
+    }
+  },
+  {
+    "id": "S009-06",
+    "group_id": "S009",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.999552309513092,
+      "ambiguous": 0.00018257346528116614,
+      "incomplete": 0.000265124486759305
+    }
+  },
+  {
+    "id": "S015-01",
+    "group_id": "S015",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.00020728410163428634,
+      "ambiguous": 0.9997342228889465,
+      "incomplete": 5.846198109793477e-05
+    }
+  },
+  {
+    "id": "S015-02",
+    "group_id": "S015",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.00011918976088054478,
+      "ambiguous": 0.9998027682304382,
+      "incomplete": 7.804707274772227e-05
+    }
+  },
+  {
+    "id": "S015-03",
+    "group_id": "S015",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 0.0002743518562056124,
+      "ambiguous": 0.00010958068014588207,
+      "incomplete": 0.9996160268783569
+    }
+  },
+  {
+    "id": "S015-04",
+    "group_id": "S015",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 0.00012539721501525491,
+      "ambiguous": 0.0002636961289681494,
+      "incomplete": 0.999610960483551
+    }
+  },
+  {
+    "id": "S015-05",
+    "group_id": "S015",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.9997513890266418,
+      "ambiguous": 0.00013517981278710067,
+      "incomplete": 0.00011346138489898294
+    }
+  },
+  {
+    "id": "S015-06",
+    "group_id": "S015",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.9995443224906921,
+      "ambiguous": 0.00028301612474024296,
+      "incomplete": 0.00017265848873648793
+    }
+  },
+  {
+    "id": "S016-01",
+    "group_id": "S016",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.0003330374602228403,
+      "ambiguous": 0.9996100068092346,
+      "incomplete": 5.6976427003974095e-05
+    }
+  },
+  {
+    "id": "S016-02",
+    "group_id": "S016",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.00021927396301180124,
+      "ambiguous": 0.99972003698349,
+      "incomplete": 6.0623817262239754e-05
+    }
+  },
+  {
+    "id": "S016-03",
+    "group_id": "S016",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 0.0002881190739572048,
+      "ambiguous": 8.2660153566394e-05,
+      "incomplete": 0.9996292591094971
+    }
+  },
+  {
+    "id": "S016-04",
+    "group_id": "S016",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 0.00010611515608616173,
+      "ambiguous": 0.00015416064707096666,
+      "incomplete": 0.9997397065162659
+    }
+  },
+  {
+    "id": "S016-05",
+    "group_id": "S016",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.999653697013855,
+      "ambiguous": 0.0002594541583675891,
+      "incomplete": 8.683906344231218e-05
+    }
+  },
+  {
+    "id": "S016-06",
+    "group_id": "S016",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.9992631077766418,
+      "ambiguous": 0.0005139116547070444,
+      "incomplete": 0.00022300197451841086
+    }
+  },
+  {
+    "id": "S018-01",
+    "group_id": "S018",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.001181634608656168,
+      "ambiguous": 0.9987087249755859,
+      "incomplete": 0.00010960950748994946
+    }
+  },
+  {
+    "id": "S018-02",
+    "group_id": "S018",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.0003684834809973836,
+      "ambiguous": 0.9995412826538086,
+      "incomplete": 9.034072718350217e-05
+    }
+  },
+  {
+    "id": "S018-03",
+    "group_id": "S018",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 0.0006700428784824908,
+      "ambiguous": 5.203661203267984e-05,
+      "incomplete": 0.9992778897285461
+    }
+  },
+  {
+    "id": "S018-04",
+    "group_id": "S018",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 0.00021052801457699388,
+      "ambiguous": 8.315660670632496e-05,
+      "incomplete": 0.9997063279151917
+    }
+  },
+  {
+    "id": "S018-05",
+    "group_id": "S018",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.9995713829994202,
+      "ambiguous": 0.00020593678345903754,
+      "incomplete": 0.00022268625616561621
+    }
+  },
+  {
+    "id": "S018-06",
+    "group_id": "S018",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.9996277093887329,
+      "ambiguous": 0.00012128657544963062,
+      "incomplete": 0.00025091576389968395
+    }
+  },
+  {
+    "id": "S041-01",
+    "group_id": "S041",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.0004865088267251849,
+      "ambiguous": 0.9993091821670532,
+      "incomplete": 0.0002043191489065066
+    }
+  },
+  {
+    "id": "S041-02",
+    "group_id": "S041",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.00014163707965053618,
+      "ambiguous": 0.9996864795684814,
+      "incomplete": 0.00017179423593916
+    }
+  },
+  {
+    "id": "S041-03",
+    "group_id": "S041",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 0.0009740506066009402,
+      "ambiguous": 0.0004531272570602596,
+      "incomplete": 0.998572826385498
+    }
+  },
+  {
+    "id": "S041-04",
+    "group_id": "S041",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 0.0003057344874832779,
+      "ambiguous": 0.0010961794760078192,
+      "incomplete": 0.998598039150238
+    }
+  },
+  {
+    "id": "S041-05",
+    "group_id": "S041",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.999707043170929,
+      "ambiguous": 0.00023297987354453653,
+      "incomplete": 5.9977239288855344e-05
+    }
+  },
+  {
+    "id": "S041-06",
+    "group_id": "S041",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.9997469782829285,
+      "ambiguous": 0.00010881436173804104,
+      "incomplete": 0.00014417691272683442
+    }
+  },
+  {
+    "id": "S048-01",
+    "group_id": "S048",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.0015235677128657699,
+      "ambiguous": 0.998432457447052,
+      "incomplete": 4.386042564874515e-05
+    }
+  },
+  {
+    "id": "S048-02",
+    "group_id": "S048",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.00045747612603008747,
+      "ambiguous": 0.9994947910308838,
+      "incomplete": 4.767578866449185e-05
+    }
+  },
+  {
+    "id": "S048-03",
+    "group_id": "S048",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 0.00034621224040165544,
+      "ambiguous": 0.00015179674664977938,
+      "incomplete": 0.9995019435882568
+    }
+  },
+  {
+    "id": "S048-04",
+    "group_id": "S048",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 6.61112935631536e-05,
+      "ambiguous": 0.0002930043265223503,
+      "incomplete": 0.9996408224105835
+    }
+  },
+  {
+    "id": "S048-05",
+    "group_id": "S048",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.9996976852416992,
+      "ambiguous": 0.00025375542463734746,
+      "incomplete": 4.861767592956312e-05
+    }
+  },
+  {
+    "id": "S048-06",
+    "group_id": "S048",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.9996786117553711,
+      "ambiguous": 0.00012790497567038983,
+      "incomplete": 0.00019350186630617827
+    }
+  },
+  {
+    "id": "S057-01",
+    "group_id": "S057",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.0029987054876983166,
+      "ambiguous": 0.9969305396080017,
+      "incomplete": 7.086048572091386e-05
+    }
+  },
+  {
+    "id": "S057-02",
+    "group_id": "S057",
+    "gold": "ambiguous",
+    "predicted": "ambiguous",
+    "probabilities": {
+      "clear": 0.000593123200815171,
+      "ambiguous": 0.9993313550949097,
+      "incomplete": 7.551833550678566e-05
+    }
+  },
+  {
+    "id": "S057-03",
+    "group_id": "S057",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 0.0002130883076461032,
+      "ambiguous": 0.0004655630327761173,
+      "incomplete": 0.9993213415145874
+    }
+  },
+  {
+    "id": "S057-04",
+    "group_id": "S057",
+    "gold": "incomplete",
+    "predicted": "incomplete",
+    "probabilities": {
+      "clear": 9.546014916850254e-05,
+      "ambiguous": 0.0014169514179229736,
+      "incomplete": 0.9984875917434692
+    }
+  },
+  {
+    "id": "S057-05",
+    "group_id": "S057",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.9993926286697388,
+      "ambiguous": 7.735664985375479e-05,
+      "incomplete": 0.0005300029879435897
+    }
+  },
+  {
+    "id": "S057-06",
+    "group_id": "S057",
+    "gold": "clear",
+    "predicted": "clear",
+    "probabilities": {
+      "clear": 0.9997603297233582,
+      "ambiguous": 0.00013040451449342072,
+      "incomplete": 0.00010934604506473988
+    }
+  }
+]

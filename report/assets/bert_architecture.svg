@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="419.04pt" height="311.112pt" viewBox="0 0 419.04 311.112" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 311.112 
+L 419.04 311.112 
+L 419.04 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 41.98608 56.240784 
+L 377.05392 56.240784 
+Q 387.09792 56.240784 387.09792 48.894984 
+L 387.09792 27.151416 
+Q 387.09792 19.805616 377.05392 19.805616 
+L 41.98608 19.805616 
+Q 31.94208 19.805616 31.94208 27.151416 
+L 31.94208 48.894984 
+Q 31.94208 56.240784 41.98608 56.240784 
+z
+" clip-path="url(#pd10353e683)" style="fill: #edf4f5; stroke: #087f83; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 41.98608 106.192224 
+L 377.05392 106.192224 
+Q 387.09792 106.192224 387.09792 98.846424 
+L 387.09792 77.102856 
+Q 387.09792 69.757056 377.05392 69.757056 
+L 41.98608 69.757056 
+Q 31.94208 69.757056 31.94208 77.102856 
+L 31.94208 98.846424 
+Q 31.94208 106.192224 41.98608 106.192224 
+z
+" clip-path="url(#pd10353e683)" style="fill: #edf4f5; stroke: #087f83; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 41.98608 179.650224 
+L 224.38512 179.650224 
+Q 234.42912 179.650224 234.42912 172.304424 
+L 234.42912 129.992616 
+Q 234.42912 122.646816 224.38512 122.646816 
+L 41.98608 122.646816 
+Q 31.94208 122.646816 31.94208 129.992616 
+L 31.94208 172.304424 
+Q 31.94208 179.650224 41.98608 179.650224 
+z
+" clip-path="url(#pd10353e683)" style="fill: #f1f4f6; stroke: #617482; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 250.90128 179.650224 
+L 377.05392 179.650224 
+Q 387.09792 179.650224 387.09792 172.304424 
+L 387.09792 129.992616 
+Q 387.09792 122.646816 377.05392 122.646816 
+L 250.90128 122.646816 
+Q 240.85728 122.646816 240.85728 129.992616 
+L 240.85728 172.304424 
+Q 240.85728 179.650224 250.90128 179.650224 
+z
+" clip-path="url(#pd10353e683)" style="fill: #edf4f5; stroke: #087f83; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 134.39088 256.046544 
+L 377.05392 256.046544 
+Q 387.09792 256.046544 387.09792 248.700744 
+L 387.09792 221.080536 
+Q 387.09792 213.734736 377.05392 213.734736 
+L 134.39088 213.734736 
+Q 124.34688 213.734736 124.34688 221.080536 
+L 124.34688 248.700744 
+Q 124.34688 256.046544 134.39088 256.046544 
+z
+" clip-path="url(#pd10353e683)" style="fill: #edf4f5; stroke: #087f83; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 13px; font-family: 'Montserrat'; text-anchor: middle; fill: #193544" x="209.52" y="41.552497" transform="rotate(-0 209.52 41.552497)">[CLS]  consigna  [SEP]  contexto  [SEP]</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Montserrat'; fill: #193544" transform="translate(81.625234 80.904218)">Embedding de token  +  posición  +  segmento</text>
+    <text style="font-size: 11px; font-family: 'Montserrat'; fill: #193544" transform="translate(131.595312 101.045218)">768 componentes por token</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 209.52 57.650977 
+Q 209.52 62.998402 209.52 66.948285 
+" style="fill: none; stroke: #087f83; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 211.92 62.148285 
+L 209.52 66.948285 
+L 207.12 62.148285 
+z
+" style="fill: #087f83; stroke: #087f83; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(75.989506 135.578364)">Capas 1–10: congeladas</text>
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(51.694194 154.858676)">Autoatención + red feed-forward</text>
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(75.843412 173.118676)">Pesos sin actualización</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(260.372131 135.578364)">Capas 11–12: ajustadas</text>
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(264.2026 154.833676)">Autoatención + FFN</text>
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(273.047912 173.113989)">Gradiente activo</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 207.565638 106.033364 
+Q 169.345354 114.419223 132.490141 122.505574 
+" style="fill: none; stroke: #087f83; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 137.692962 123.821119 
+L 132.490141 122.505574 
+L 136.66427 119.132645 
+z
+" style="fill: #087f83; stroke: #087f83; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 235.62263 151.14852 
+Q 237.640758 151.14852 238.261345 151.14852 
+" style="fill: none; stroke: #087f83; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 233.461345 148.74852 
+L 238.261345 151.14852 
+L 233.461345 153.54852 
+z
+" style="fill: #087f83; stroke: #087f83; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(84.802922 195.337569)">12 cabezas por capa</text>
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(80.530031 212.47821)">FFN: 768 → 3072 → 768</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'Montserrat'; fill: #193544" transform="translate(136.036384 227.875218)">[CLS] final → pooler → capa lineal de 3 salidas</text>
+    <text style="font-size: 11px; font-family: 'Montserrat'; fill: #193544" transform="translate(151.947712 248.483718)">softmax: clara / ambigua / incompleta</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 313.9776 181.064004 
+Q 313.9776 196.692446 313.9776 210.923345 
+" style="fill: none; stroke: #087f83; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 316.3776 206.123345 
+L 313.9776 210.923345 
+L 311.5776 206.123345 
+z
+" style="fill: #087f83; stroke: #087f83; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #087f83" transform="translate(37.685897 226.85796)">Pooler y cabeza</text>
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #087f83" transform="translate(51.249178 237.82896)">ajustados</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 111.07703 234.89064 
+Q 117.112155 234.89064 121.749739 234.89064 
+" style="fill: none; stroke: #087f83; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 116.949739 232.49064 
+L 121.749739 234.89064 
+L 116.949739 237.29064 
+z
+" style="fill: #087f83; stroke: #087f83; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'Montserrat'; text-anchor: middle; fill: #617482" x="209.52" y="284.84208" transform="rotate(-0 209.52 284.84208)">Esquema conceptual; no representa mapas de atención medidos.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd10353e683">
+   <rect x="8.64" y="8.64" width="401.76" height="293.832"/>
+  </clipPath>
+ </defs>
+</svg>

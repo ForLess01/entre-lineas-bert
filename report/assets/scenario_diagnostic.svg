@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="526.251362pt" height="319.68pt" viewBox="0 0 526.251362 319.68" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 319.68 
+L 526.251362 319.68 
+L 526.251362 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 41.499375 275.66 
+L 283.22908 275.66 
+L 283.22908 8.64 
+L 41.499375 8.64 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 41.499375 20.777273 
+L 190.715242 20.777273 
+L 190.715242 29.303456 
+L 41.499375 29.303456 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #087f83"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 41.499375 45.854282 
+L 265.323176 45.854282 
+L 265.323176 54.380466 
+L 41.499375 54.380466 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #087f83"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 41.499375 70.931292 
+L 265.323176 70.931292 
+L 265.323176 79.457476 
+L 41.499375 79.457476 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #087f83"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 41.499375 96.008302 
+L 265.323176 96.008302 
+L 265.323176 104.534485 
+L 41.499375 104.534485 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #087f83"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 41.499375 121.085312 
+L 265.323176 121.085312 
+L 265.323176 129.611495 
+L 41.499375 129.611495 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #087f83"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 41.499375 146.162322 
+L 265.323176 146.162322 
+L 265.323176 154.688505 
+L 41.499375 154.688505 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #087f83"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 41.499375 171.239331 
+L 265.323176 171.239331 
+L 265.323176 179.765515 
+L 41.499375 179.765515 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #087f83"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 41.499375 196.316341 
+L 265.323176 196.316341 
+L 265.323176 204.842524 
+L 41.499375 204.842524 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #087f83"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 41.499375 221.393351 
+L 265.323176 221.393351 
+L 265.323176 229.919534 
+L 41.499375 229.919534 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #087f83"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 41.499375 246.470361 
+L 265.323176 246.470361 
+L 265.323176 254.996544 
+L 41.499375 254.996544 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #087f83"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 41.499375 29.303456 
+L 153.411275 29.303456 
+L 153.411275 37.829639 
+L 41.499375 37.829639 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #9a581b"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 41.499375 54.380466 
+L 153.411275 54.380466 
+L 153.411275 62.906649 
+L 41.499375 62.906649 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #9a581b"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 41.499375 79.457476 
+L 153.411275 79.457476 
+L 153.411275 87.983659 
+L 41.499375 87.983659 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #9a581b"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 41.499375 104.534485 
+L 153.411275 104.534485 
+L 153.411275 113.060669 
+L 41.499375 113.060669 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #9a581b"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 41.499375 129.611495 
+L 153.411275 129.611495 
+L 153.411275 138.137678 
+L 41.499375 138.137678 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #9a581b"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 41.499375 154.688505 
+L 116.107309 154.688505 
+L 116.107309 163.214688 
+L 41.499375 163.214688 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #9a581b"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 41.499375 179.765515 
+L 153.411275 179.765515 
+L 153.411275 188.291698 
+L 41.499375 188.291698 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #9a581b"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 41.499375 204.842524 
+L 153.411275 204.842524 
+L 153.411275 213.368708 
+L 41.499375 213.368708 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #9a581b"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 41.499375 229.919534 
+L 153.411275 229.919534 
+L 153.411275 238.445718 
+L 41.499375 238.445718 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #9a581b"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 41.499375 254.996544 
+L 153.411275 254.996544 
+L 153.411275 263.522727 
+L 41.499375 263.522727 
+z
+" clip-path="url(#pcb9f423e01)" style="fill: #9a581b"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 41.499375 275.66 
+L 41.499375 8.64 
+" clip-path="url(#pcb9f423e01)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.16; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m060243e901" d="M 0 0 
+L 0 3.5 
+" style="stroke: #617482; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m060243e901" x="41.499375" y="275.66" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: middle; fill: #617482" x="41.499375" y="292.34" transform="rotate(-0 41.499375 292.34)">0.0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 86.264135 275.66 
+L 86.264135 8.64 
+" clip-path="url(#pcb9f423e01)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.16; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m060243e901" x="86.264135" y="275.66" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: middle; fill: #617482" x="86.264135" y="292.34" transform="rotate(-0 86.264135 292.34)">0.2</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 131.028895 275.66 
+L 131.028895 8.64 
+" clip-path="url(#pcb9f423e01)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.16; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m060243e901" x="131.028895" y="275.66" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: middle; fill: #617482" x="131.028895" y="292.34" transform="rotate(-0 131.028895 292.34)">0.4</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 175.793655 275.66 
+L 175.793655 8.64 
+" clip-path="url(#pcb9f423e01)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.16; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m060243e901" x="175.793655" y="275.66" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: middle; fill: #617482" x="175.793655" y="292.34" transform="rotate(-0 175.793655 292.34)">0.6</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 220.558415 275.66 
+L 220.558415 8.64 
+" clip-path="url(#pcb9f423e01)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.16; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m060243e901" x="220.558415" y="275.66" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: middle; fill: #617482" x="220.558415" y="292.34" transform="rotate(-0 220.558415 292.34)">0.8</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 265.323176 275.66 
+L 265.323176 8.64 
+" clip-path="url(#pcb9f423e01)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.16; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m060243e901" x="265.323176" y="275.66" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: middle; fill: #617482" x="265.323176" y="292.34" transform="rotate(-0 265.323176 292.34)">1.0</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: middle; fill: #193544" x="162.364227" y="308.53" transform="rotate(-0 162.364227 308.53)">Fracción correcta (6 variantes por escenario)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13">
+      <defs>
+       <path id="mb758334f5a" d="M 0 0 
+L -3.5 0 
+" style="stroke: #617482; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mb758334f5a" x="41.499375" y="29.303456" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: end; fill: #617482" x="34.499375" y="34.143456" transform="rotate(-0 34.499375 34.143456)">S002</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mb758334f5a" x="41.499375" y="54.380466" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: end; fill: #617482" x="34.499375" y="59.220466" transform="rotate(-0 34.499375 59.220466)">S007</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mb758334f5a" x="41.499375" y="79.457476" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: end; fill: #617482" x="34.499375" y="84.297476" transform="rotate(-0 34.499375 84.297476)">S008</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mb758334f5a" x="41.499375" y="104.534485" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: end; fill: #617482" x="34.499375" y="109.374485" transform="rotate(-0 34.499375 109.374485)">S009</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mb758334f5a" x="41.499375" y="129.611495" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: end; fill: #617482" x="34.499375" y="134.451495" transform="rotate(-0 34.499375 134.451495)">S015</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#mb758334f5a" x="41.499375" y="154.688505" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: end; fill: #617482" x="34.499375" y="159.528505" transform="rotate(-0 34.499375 159.528505)">S016</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#mb758334f5a" x="41.499375" y="179.765515" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: end; fill: #617482" x="34.499375" y="184.605515" transform="rotate(-0 34.499375 184.605515)">S018</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#mb758334f5a" x="41.499375" y="204.842524" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: end; fill: #617482" x="34.499375" y="209.682524" transform="rotate(-0 34.499375 209.682524)">S041</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#mb758334f5a" x="41.499375" y="229.919534" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: end; fill: #617482" x="34.499375" y="234.759534" transform="rotate(-0 34.499375 234.759534)">S048</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#mb758334f5a" x="41.499375" y="254.996544" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: end; fill: #617482" x="34.499375" y="259.836544" transform="rotate(-0 34.499375 259.836544)">S057</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_23">
+    <path d="M 41.499375 275.66 
+L 41.499375 8.64 
+" style="fill: none; stroke: #cbd6dc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 41.499375 275.66 
+L 283.22908 275.66 
+" style="fill: none; stroke: #cbd6dc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_25">
+    <path d="M 305.158664 129.33304 
+L 447.618037 129.33304 
+Q 451.646865 129.33304 451.646865 122.65754 
+L 451.646865 38.81326 
+Q 451.646865 32.13776 447.618037 32.13776 
+L 305.158664 32.13776 
+Q 301.129836 32.13776 301.129836 38.81326 
+L 301.129836 122.65754 
+Q 301.129836 129.33304 305.158664 129.33304 
+z
+" clip-path="url(#p53cdb41226)" style="fill: #edf4f5; stroke: #087f83; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11px; font-family: 'Montserrat'; fill: #193544" transform="translate(334.956163 64.703072)">58 / 60 aciertos</text>
+    <text style="font-size: 11px; font-family: 'Montserrat'; fill: #193544" transform="translate(315.053038 84.816572)">9 / 10 familias sin fallos</text>
+    <text style="font-size: 11px; font-family: 'Montserrat'; fill: #193544" transform="translate(340.422648 104.6989)">Errores: S002</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(309.509799 166.172769)">La unidad de diversidad es el escenario,</text>
+    <text style="font-size: 10px; font-family: 'Montserrat'; fill: #193544" transform="translate(309.509799 186.655144)">no cada variante ni cada par de contraste.</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 9.5px; font-family: 'Montserrat'; fill: #617482" transform="translate(309.509799 210.670477)">No equivale a evaluar diez cursos</text>
+    <text style="font-size: 9.5px; font-family: 'Montserrat'; fill: #617482" transform="translate(309.509799 231.279123)">o diez instituciones diferentes.</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_26">
+     <path d="M 311.163674 244.4896 
+L 329.163674 244.4896 
+L 329.163674 238.1896 
+L 311.163674 238.1896 
+z
+" style="fill: #087f83"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 9px; font-family: 'Montserrat'; text-anchor: start; fill: #193544" x="336.363674" y="244.4896" transform="rotate(-0 336.363674 244.4896)">Con contexto</text>
+    </g>
+    <g id="patch_27">
+     <path d="M 311.163674 259.9606 
+L 329.163674 259.9606 
+L 329.163674 253.6606 
+L 311.163674 253.6606 
+z
+" style="fill: #9a581b"/>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 9px; font-family: 'Montserrat'; text-anchor: start; fill: #193544" x="336.363674" y="259.9606" transform="rotate(-0 336.363674 259.9606)">Sin contexto</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcb9f423e01">
+   <rect x="41.499375" y="8.64" width="241.729705" height="267.02"/>
+  </clipPath>
+  <clipPath id="p53cdb41226">
+   <rect x="298.22908" y="8.64" width="161.153136" height="267.02"/>
+  </clipPath>
+ </defs>
+</svg>

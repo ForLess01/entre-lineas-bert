@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="419.04pt" height="227.952pt" viewBox="0 0 419.04 227.952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 227.952 
+L 419.04 227.952 
+L 419.04 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 21.89808 190.239264 
+L 129.97152 190.239264 
+Q 140.01552 190.239264 140.01552 184.972464 
+L 140.01552 85.113936 
+Q 140.01552 79.847136 129.97152 79.847136 
+L 21.89808 79.847136 
+Q 11.85408 79.847136 11.85408 85.113936 
+L 11.85408 184.972464 
+Q 11.85408 190.239264 21.89808 190.239264 
+z
+" clip-path="url(#p0f31c8f4ec)" style="fill: #edf4f5; stroke: #087f83; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 154.47888 190.239264 
+L 262.55232 190.239264 
+Q 272.59632 190.239264 272.59632 184.972464 
+L 272.59632 85.113936 
+Q 272.59632 79.847136 262.55232 79.847136 
+L 154.47888 79.847136 
+Q 144.43488 79.847136 144.43488 85.113936 
+L 144.43488 184.972464 
+Q 144.43488 190.239264 154.47888 190.239264 
+z
+" clip-path="url(#p0f31c8f4ec)" style="fill: #edf4f5; stroke: #9a581b; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 287.05968 190.239264 
+L 395.13312 190.239264 
+Q 405.17712 190.239264 405.17712 184.972464 
+L 405.17712 85.113936 
+Q 405.17712 79.847136 395.13312 79.847136 
+L 287.05968 79.847136 
+Q 277.01568 79.847136 277.01568 85.113936 
+L 277.01568 184.972464 
+Q 277.01568 190.239264 287.05968 190.239264 
+z
+" clip-path="url(#p0f31c8f4ec)" style="fill: #edf4f5; stroke: #617482; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Montserrat'; text-anchor: start; fill: #087f83" x="16.6752" y="21.28032" transform="rotate(-0 16.6752 21.28032)">UNA MISMA INSTRUCCIÓN</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Montserrat'; text-anchor: start; fill: #193544" x="16.6752" y="48.66768" transform="rotate(-0 16.6752 48.66768)">«Revise los archivos y corrija el documento indicado.»</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(45.834019 97.218591)">La corrección</text>
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(54.594956 113.675091)">solicitada</text>
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(47.499019 129.280809)">corresponde</text>
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(43.417378 146.588091)">únicamente al</text>
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(31.278628 162.432872)">informe; el anexo se</text>
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(26.834878 178.627809)">consulta como apoyo.</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Montserrat'; text-anchor: middle; fill: #087f83" x="75.73392" y="208.7784" transform="rotate(-0 75.73392 208.7784)">Clara</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 75.73392 63.306195 
+Q 75.73392 68.679945 75.73392 72.656153 
+" style="fill: none; stroke: #087f83; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 78.13392 67.856153 
+L 75.73392 72.656153 
+L 73.33392 67.856153 
+z
+" style="fill: #087f83; stroke: #087f83; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(171.100912 97.241091)">La ficha indica el</text>
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(167.293491 112.824309)">informe y el anexo</text>
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(165.689662 130.131591)">como documentos</text>
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(176.064975 145.737309)">pendientes de</text>
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(167.263959 162.410372)">corrección; ambos</text>
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(171.505913 179.501091)">serán evaluados.</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Montserrat'; text-anchor: middle; fill: #9a581b" x="208.31472" y="208.7784" transform="rotate(-0 208.31472 208.7784)">Ambigua</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 208.31472 63.306195 
+Q 208.31472 68.679945 208.31472 72.656153 
+" style="fill: none; stroke: #9a581b; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 210.71472 67.856153 
+L 208.31472 72.656153 
+L 205.91472 67.856153 
+z
+" style="fill: #9a581b; stroke: #9a581b; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(300.036009 113.675091)">La revisión se hará</text>
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(298.894837 129.258309)">en parejas durante</text>
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(317.614134 146.588091)">el taller de</text>
+    <text style="font-size: 9px; font-family: 'Montserrat'; fill: #193544" transform="translate(320.608041 163.044591)">escritura.</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'Montserrat'; text-anchor: middle; fill: #617482" x="340.89552" y="208.7784" transform="rotate(-0 340.89552 208.7784)">Incompleta</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 340.89552 63.306195 
+Q 340.89552 68.679945 340.89552 72.656153 
+" style="fill: none; stroke: #617482; stroke-width: 1.25; stroke-linecap: round"/>
+    <path d="M 343.29552 67.856153 
+L 340.89552 72.656153 
+L 338.49552 67.856153 
+z
+" style="fill: #617482; stroke: #617482; stroke-width: 1.25; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p0f31c8f4ec">
+   <rect x="8.64" y="8.64" width="401.76" height="210.672"/>
+  </clipPath>
+ </defs>
+</svg>

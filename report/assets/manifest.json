@@ -1,0 +1,95 @@
+{
+  "version": "2.0",
+  "source_sha256": {
+    "data/corpus.jsonl": "cc80e59980cbfc3f4cec0671d9257083b097a985dcf1b84ed637db8a0783c041",
+    "data/manifest.json": "66e6878c84cb14115cfc00d5d4863f94f9e095ff51429f2b91e63756b53ba77b",
+    "results/experiment/summary.json": "31ce445b1e13375ca74c4245731c55308d14dc928fc24b6d8eba04ec8aaa751e",
+    "results/experiment/with_context/predictions.json": "be59942894c310966762f62bc77308b5277c17ff7c6f59901fbc03a6776b375b",
+    "results/experiment/with_context/history.json": "9115208002a1376ae99b5b22dfdc1620d403f85dec578b56b2d3b294d107ead1",
+    "results/experiment/without_context/predictions.json": "02e49fb4d0ab9fdfe877875890dc120c1c7ead5f69ebb0f50fd1859d3d0a3630",
+    "results/experiment/without_context/history.json": "63f39db1eb9314be3bf6da9c7563aa37cb6a52ab8dfb8e8017e42521c960e16f",
+    "results/experiment/with_context/checkpoint/config.json": "d3236c2ff0be8e92dc87d04b5d01502f3c14fcceb4e29e855cc1fe8979c4c719"
+  },
+  "assets_sha256": {
+    "bert_architecture.pdf": "8989816e8ee1dd69c892114d28465f5d430b30095d60115c4e5dfbe0cbaaece3",
+    "bert_architecture.png": "4255e1ec3fc88de9009e6397b31cfa3a802e10bc483742ee08f171355815eae0",
+    "bert_architecture.svg": "21fb15f4dc1f7214eef4c74f3e86573c65532f1c369b82942c7e2896b14dc184",
+    "confidence_diagnostic.pdf": "b249a7e520342cbc6ea38aaee1c5b7e3d829c55e06c9181d4c9b65612273c463",
+    "confidence_diagnostic.png": "3f51f42a252e7d9697f32c4d6891d28a00e30c18e1784e2fa61ed0bb1358148e",
+    "confidence_diagnostic.svg": "a5d992471184e7d94251f8deda72ca9e9ebf588b4d7776144b85d3ad1424a85c",
+    "confusion_matrices.pdf": "436530c955073731baec7c94c90c0aa607890459a4eef3cbf428ea47263f4211",
+    "confusion_matrices.png": "7aa26f6160934d09ab8cde0324c55c33641028ab50565eb33687eb0d40474777",
+    "confusion_matrices.svg": "b7df33f726fab77156fd1d1ea90a8b434626c17623ac936771e9d8ec5694af5b",
+    "context_storyboard.pdf": "4265be9f1d0980db8b17213a042ebbd6a2845a30c30c1617b6bec5e6e04e03d0",
+    "context_storyboard.png": "21b5f49b27c07faf3683e6b8d805af0cfb7ddb4ec5dbc1ac5a02db517a75bba0",
+    "context_storyboard.svg": "3865c1f68998983f9e9d61f6f42e57e0fd54503879ef7d27c7c870c9346e3463",
+    "group_split.pdf": "e0ccc46d888b5e6bf93f9ce568153783ad381783adf8e274c1078e2fe3df516b",
+    "group_split.png": "f44af1857c7361b7f03292becaaa9c43ddf8045b4a8a7e4d4d15a9261b365968",
+    "group_split.svg": "b47685eb6c1b261c3e26f08c62d626ca1b8aab93c76d01c7daaa0a123b38a37d",
+    "learning_curves.pdf": "6b0365ddc67868d1ad0bd87748147046b0e37af823502208f0092240d43db2b6",
+    "learning_curves.png": "18f38ad4ef6221ff31d110af0eff370bb66756c1c0dbba60ef9e63938fa5a06f",
+    "learning_curves.svg": "cfb0c8c7ed192a8bc7cb728ee354103379da483f0cb4ba3131684e0074e9484e",
+    "model_comparison.pdf": "1d6b0311cd5e6af3173a2a1a572ddf4a59920ff8c4efe42cac3a03a6ddb068ca",
+    "model_comparison.png": "a83c1048daa230e21c90bf36678e44cfb2f25a0588d15d855b921d297b4d47c5",
+    "model_comparison.svg": "e1ca99eefc79e4bbac4e6758488ac3fd1e61393cf16a8460d57623acb2147627",
+    "scenario_diagnostic.pdf": "cb79a5c97a2c67b16ca6a56903bb0f4b93c0e734de433459ba334d50db7b0417",
+    "scenario_diagnostic.png": "807bb28697d39f85a4183234b3435c9a8968b6bea5a406c507163428060af135",
+    "scenario_diagnostic.svg": "5de63a801c28357c9e03bb67226017fe8b1f379358c3c39224d2a4fec606581b"
+  },
+  "architecture": {
+    "architectures": [
+      "BertForSequenceClassification"
+    ],
+    "attention_probs_dropout_prob": 0.1,
+    "classifier_dropout": null,
+    "dtype": "float32",
+    "gradient_checkpointing": false,
+    "hidden_act": "gelu",
+    "hidden_dropout_prob": 0.1,
+    "hidden_size": 768,
+    "id2label": {
+      "0": "clear",
+      "1": "ambiguous",
+      "2": "incomplete"
+    },
+    "initializer_range": 0.02,
+    "intermediate_size": 3072,
+    "label2id": {
+      "ambiguous": 1,
+      "clear": 0,
+      "incomplete": 2
+    },
+    "layer_norm_eps": 1e-12,
+    "max_position_embeddings": 512,
+    "model_type": "bert",
+    "num_attention_heads": 12,
+    "num_hidden_layers": 12,
+    "output_past": true,
+    "pad_token_id": 1,
+    "position_embedding_type": "absolute",
+    "problem_type": "single_label_classification",
+    "transformers_version": "4.57.6",
+    "type_vocab_size": 2,
+    "use_cache": true,
+    "vocab_size": 31002
+  },
+  "conditions": {
+    "with_context": {
+      "n": 60,
+      "accuracy": 0.9666666666666667,
+      "macro_f1": 0.9666666666666667,
+      "brier": 0.03478010339695329,
+      "ece": 0.020693148175875267,
+      "bin_count": 5
+    },
+    "without_context": {
+      "n": 60,
+      "accuracy": 0.48333333333333334,
+      "macro_f1": 0.3941391941391941,
+      "brier": 0.5757049752584209,
+      "ece": 0.026312287151813496,
+      "bin_count": 5
+    }
+  },
+  "caveat": "Descriptive diagnostics on constructed test examples; not independent human or external validation."
+}

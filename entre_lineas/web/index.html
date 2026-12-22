@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A local Spanish BERT research workbench for comparing academic instructions under different contexts.">
+  <title>Entre líneas — Context Lab</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#workbench">Skip to workbench</a>
+  <div class="page-shell">
+    <header class="masthead">
+      <a class="brand" href="/" aria-label="Entre líneas home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Entre líneas<span class="brand-sub">Context Lab</span></span></a>
+      <p class="masthead-note">Spanish BERT<span>Local research demonstration</span></p>
+    </header>
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div><p class="eyebrow">Read beyond the sentence</p><h1 id="page-title">One instruction.<br>A different reading.</h1></div>
+        <div class="intro-detail"><p>Keep an academic instruction fixed. Change its context. Explore how a fine-tuned Spanish BERT changes its prediction.</p><p class="scope-note">A controlled experiment, not an authority on what a teacher meant.</p></div>
+      </section>
+      <section id="workbench" class="workbench" aria-label="Instruction analysis workbench">
+        <div class="editor">
+          <div class="section-heading"><h2><span class="step">01</span> Set the reading</h2><span class="local-note">Text stays on this computer</span></div>
+          <div class="examples">
+            <label for="example-select">Explore a constructed example</label>
+            <div class="example-actions"><select id="example-select" disabled><option value="">Loading examples…</option></select><button id="load-example" class="button secondary" type="button" disabled>Load example</button></div>
+            <p id="example-note" class="hint">Or write your own Spanish instruction below.</p>
+          </div>
+          <form id="analysis-form" novalidate>
+            <div class="field instruction-field"><div class="label-row"><label for="instruction">Instruction <span class="required">Required</span></label><span id="instruction-count" class="counter">0 / 2,000</span></div><textarea id="instruction" data-testid="instruction" name="instruction" rows="3" maxlength="2000" required placeholder="Escriba aquí una consigna académica en español…" aria-describedby="instruction-error length-hint"></textarea><p id="instruction-error" class="field-error" hidden>Enter a Spanish instruction before analyzing.</p></div>
+            <div class="context-heading"><h3>Change the context, not the instruction</h3><label class="toggle"><input id="compare" data-testid="compare" type="checkbox" checked><span>Compare two contexts</span></label></div>
+            <div id="contexts" class="contexts">
+              <div class="field context-a"><div class="label-row"><label for="context-a"><span class="context-tag">A</span> Original context</label></div><textarea id="context-a" data-testid="context-a" rows="5" maxlength="4000" placeholder="Información disponible al leer la consigna…" aria-describedby="reference-a"></textarea><p id="reference-a" class="reference" hidden></p></div>
+              <div class="field context-b"><div class="label-row"><label for="context-b"><span class="context-tag">B</span> Alternative context</label></div><textarea id="context-b" data-testid="context-b" rows="5" maxlength="4000" placeholder="Añada o cambie la información que aclara la lectura…" aria-describedby="reference-b"></textarea><p id="reference-b" class="reference" hidden></p></div>
+            </div>
+            <p id="length-hint" class="hint">The model accepts at most 128 tokens per instruction/context pair. Long inputs are rejected, not silently shortened.</p>
+            <label class="explain-option"><input id="explain" type="checkbox"><span>Inspect a two-word sensitivity cue <small>Slower; not a validated explanation</small></span></label>
+            <div class="form-actions"><button id="analyze" data-testid="analyze" class="button primary" type="submit" disabled>Analyze contexts <span aria-hidden="true">→</span></button><button id="reset" class="button quiet" type="button">Reset inputs</button><span id="model-status" class="model-status">Loading local model details…</span></div>
+          </form>
+          <div id="connection-error" class="notice error-notice" hidden><strong>Local service unavailable</strong><p>Start <code>python -m entre_lineas serve</code> in the project environment, then retry. Your text has not been submitted.</p><button id="retry" class="button secondary" type="button">Retry connection</button></div>
+        </div>
+        <aside class="reading" aria-labelledby="reading-title">
+          <div class="section-heading"><h2 id="reading-title"><span class="step">02</span> Compare the reading</h2><button id="copy-results" class="copy-button" type="button" disabled>Copy JSON</button></div>
+          <div id="reading-empty" class="reading-empty"><div class="empty-lines" aria-hidden="true"><span></span><span></span><span></span></div><h3>The context makes the difference.</h3><p>Enter an instruction and run the model. Predictions for each context will appear here.</p></div>
+          <p id="analysis-status" data-testid="status" class="analysis-status" role="status" aria-live="polite"></p>
+          <div id="results" data-testid="results" class="results" aria-live="polite"></div>
+          <div class="reading-caution"><span class="caution-label">Interpret with care</span><p>Bars are uncalibrated model scores, not a guarantee of correctness. An incorrect prediction can still have a high score.</p></div>
+        </aside>
+      </section>
+      <section class="experiment" aria-labelledby="experiment-title">
+        <div class="experiment-heading"><p class="eyebrow">What was actually measured</p><h2 id="experiment-title">A context experiment.<br>Not a classroom verdict.</h2><p>Macro-F1 on <strong>60 constructed test examples</strong> from <strong>10 held-out scenarios</strong>. One training seed; no independent human annotation or external validation.</p></div>
+        <div id="experiment-bars" class="experiment-bars"><p class="hint">Loading the recorded experiment…</p></div>
+      </section>
+      <section class="method-note"><span class="section-number">Research boundary</span><p>This prototype distinguishes <strong>clear</strong>, <strong>ambiguous</strong> and <strong>incomplete</strong> instructions under an explicit constructed-corpus annotation policy. It does not grade students, establish teacher intent, or prove that a task is defective.</p><p class="small-note">Two test errors occur in the same scenario. Load the observed failure case to inspect them rather than hiding them.</p></section>
+    </main>
+    <footer><span>Entre líneas / NLP research prototype</span><span>BETO · Local inference · No cloud API</span></footer>
+  </div>
+</body>
+</html>

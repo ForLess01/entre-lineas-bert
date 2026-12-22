@@ -1,0 +1,64 @@
+{
+  "version": "1.1",
+  "seed": 42,
+  "examples": 360,
+  "groups": 60,
+  "provenance": "constructed_ai_assisted",
+  "annotation": "AI-assisted construction; no independent human validation",
+  "label_mapping": {
+    "clear": 0,
+    "ambiguous": 1,
+    "incomplete": 2
+  },
+  "label_counts": {
+    "ambiguous": 120,
+    "incomplete": 120,
+    "clear": 120
+  },
+  "split_counts": {
+    "train": 240,
+    "test": 60,
+    "validation": 60
+  },
+  "group_counts": {
+    "train": 40,
+    "validation": 10,
+    "test": 10
+  },
+  "split_label_counts": {
+    "train": {
+      "ambiguous": 80,
+      "incomplete": 80,
+      "clear": 80
+    },
+    "validation": {
+      "ambiguous": 20,
+      "incomplete": 20,
+      "clear": 20
+    },
+    "test": {
+      "ambiguous": 20,
+      "incomplete": 20,
+      "clear": 20
+    }
+  },
+  "category_counts": {
+    "contextual_reference": 48,
+    "scope_distribution": 48,
+    "comparison_reference": 48,
+    "coordination": 42,
+    "format_quantity": 48,
+    "timing": 42,
+    "evaluation_criteria": 42,
+    "referential_identity": 42
+  },
+  "sha256": "cc80e59980cbfc3f4cec0671d9257083b097a985dcf1b84ed637db8a0783c041",
+  "scenarios_sha256": "0b5cf856112f3ca88fb046e170c34a4ecb8128da01524d6e98abaf0b949f5a8d",
+  "limitations": [
+    "Constructed data, not an authentic university sample.",
+    "Labels operationalize contextual referent resolution; ambiguity is not objective ground truth.",
+    "All scenario variants stay together, but shared linguistic construction patterns remain.",
+    "Logistical perturbations are correlated within each group, not independent observations.",
+    "No annotator agreement or external validation has been measured."
+  ]
+}

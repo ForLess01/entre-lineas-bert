@@ -1,0 +1,20 @@
+{
+  "command": "train",
+  "data": "data/corpus.jsonl",
+  "output": "results/experiment",
+  "model": "dccuchile/bert-base-spanish-wwm-cased",
+  "revision": "c4d86612f51b4f46759c8390d1798c2febe71b93",
+  "offline": true,
+  "epochs": 5,
+  "batch_size": 8,
+  "max_length": 128,
+  "train_layers": 2,
+  "learning_rate": 5e-05,
+  "seed": 42,
+  "device": "cpu",
+  "source_identity": {
+    "requested_revision": "c4d86612f51b4f46759c8390d1798c2febe71b93",
+    "resolved_revision": "c4d86612f51b4f46759c8390d1798c2febe71b93",
+    "source_kind": "hub_commit"
+  }
+}

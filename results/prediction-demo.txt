@@ -1,0 +1,12 @@
+$ .venv/bin/python -m entre_lineas predict --checkpoint results/experiment/with_context/checkpoint --instruction 'Documente los errores del sistema señalado.' --context 'El clasificador y el analizador aparecen señalados como sistemas que produjeron errores durante la prueba.' --device cpu --explain
+{
+  "prediction": "clear",
+  "probabilities": {
+    "clear": 0.8419947624206543,
+    "ambiguous": 0.15781719982624054,
+    "incomplete": 0.00018798865494318306
+  },
+  "warning": "Experimental synthetic-corpus model. Scores are uncalibrated; a human must review the instruction.",
+  "context_used": true,
+  "candidate_span": null
+}

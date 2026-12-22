@@ -1,0 +1,39 @@
+{
+  "sha256": "cc80e59980cbfc3f4cec0671d9257083b097a985dcf1b84ed637db8a0783c041",
+  "rows": 360,
+  "splits": {
+    "train": {
+      "rows": 240,
+      "groups": 40,
+      "labels": {
+        "ambiguous": 80,
+        "incomplete": 80,
+        "clear": 80
+      },
+      "instruction_only_oracle_accuracy": 0.5
+    },
+    "validation": {
+      "rows": 60,
+      "groups": 10,
+      "labels": {
+        "ambiguous": 20,
+        "incomplete": 20,
+        "clear": 20
+      },
+      "instruction_only_oracle_accuracy": 0.5
+    },
+    "test": {
+      "rows": 60,
+      "groups": 10,
+      "labels": {
+        "ambiguous": 20,
+        "incomplete": 20,
+        "clear": 20
+      },
+      "instruction_only_oracle_accuracy": 0.5
+    }
+  },
+  "provenance": {
+    "constructed_ai_assisted": 360
+  }
+}

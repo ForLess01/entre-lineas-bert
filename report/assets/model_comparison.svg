@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="514.4675pt" height="262.08pt" viewBox="0 0 514.4675 262.08" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 262.08 
+L 514.4675 262.08 
+L 514.4675 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 53.5925 222.06 
+L 505.8275 222.06 
+L 505.8275 8.64 
+L 53.5925 8.64 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m060243e901" d="M 0 0 
+L 0 3.5 
+" style="stroke: #617482; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m060243e901" x="110.291294" y="222.06" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'Montserrat'; fill: #617482" transform="translate(96.160044 238.74)">BETO</text>
+      <text style="font-size: 10px; font-family: 'Montserrat'; fill: #617482" transform="translate(77.781919 250.93)">con contexto</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m060243e901" x="223.237098" y="222.06" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'Montserrat'; fill: #617482" transform="translate(209.105848 238.74)">BETO</text>
+      <text style="font-size: 10px; font-family: 'Montserrat'; fill: #617482" transform="translate(192.841785 250.93)">sin contexto</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m060243e901" x="336.182902" y="222.06" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'Montserrat'; fill: #617482" transform="translate(319.432902 238.74)">TF-IDF</text>
+      <text style="font-size: 10px; font-family: 'Montserrat'; fill: #617482" transform="translate(303.673527 250.93)">con contexto</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m060243e901" x="449.128706" y="222.06" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'Montserrat'; fill: #617482" transform="translate(432.378706 238.74)">TF-IDF</text>
+      <text style="font-size: 10px; font-family: 'Montserrat'; fill: #617482" transform="translate(418.733394 250.93)">sin contexto</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5">
+      <path d="M 53.5925 222.06 
+L 505.8275 222.06 
+" clip-path="url(#p40d83e53ae)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.17; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <defs>
+       <path id="mb758334f5a" d="M 0 0 
+L -3.5 0 
+" style="stroke: #617482; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mb758334f5a" x="53.5925" y="222.06" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: end; fill: #617482" x="46.5925" y="226.9" transform="rotate(-0 46.5925 226.9)">0.00</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7">
+      <path d="M 53.5925 174.843186 
+L 505.8275 174.843186 
+" clip-path="url(#p40d83e53ae)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.17; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mb758334f5a" x="53.5925" y="174.843186" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: end; fill: #617482" x="46.5925" y="179.683186" transform="rotate(-0 46.5925 179.683186)">0.25</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9">
+      <path d="M 53.5925 127.626372 
+L 505.8275 127.626372 
+" clip-path="url(#p40d83e53ae)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.17; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mb758334f5a" x="53.5925" y="127.626372" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: end; fill: #617482" x="46.5925" y="132.466372" transform="rotate(-0 46.5925 132.466372)">0.50</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_11">
+      <path d="M 53.5925 80.409558 
+L 505.8275 80.409558 
+" clip-path="url(#p40d83e53ae)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.17; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mb758334f5a" x="53.5925" y="80.409558" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: end; fill: #617482" x="46.5925" y="85.249558" transform="rotate(-0 46.5925 85.249558)">0.75</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_13">
+      <path d="M 53.5925 33.192743 
+L 505.8275 33.192743 
+" clip-path="url(#p40d83e53ae)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.17; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mb758334f5a" x="53.5925" y="33.192743" style="fill: #617482; stroke: #617482; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: end; fill: #617482" x="46.5925" y="38.032743" transform="rotate(-0 46.5925 38.032743)">1.00</text>
+     </g>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: middle; fill: #193544" x="18.32" y="115.35" transform="rotate(-90 18.32 115.35)">Puntuación (0–1)</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 74.148636 222.06 
+L 110.291294 222.06 
+L 110.291294 39.488319 
+L 74.148636 39.488319 
+z
+" clip-path="url(#p40d83e53ae)" style="fill: #617482"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 187.094441 222.06 
+L 223.237098 222.06 
+L 223.237098 130.774159 
+L 187.094441 130.774159 
+z
+" clip-path="url(#p40d83e53ae)" style="fill: #617482"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 300.040245 222.06 
+L 336.182902 222.06 
+L 336.182902 70.966195 
+L 300.040245 70.966195 
+z
+" clip-path="url(#p40d83e53ae)" style="fill: #617482"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 412.986049 222.06 
+L 449.128706 222.06 
+L 449.128706 143.36531 
+L 412.986049 143.36531 
+z
+" clip-path="url(#p40d83e53ae)" style="fill: #617482"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 110.291294 222.06 
+L 146.433951 222.06 
+L 146.433951 39.488319 
+L 110.291294 39.488319 
+z
+" clip-path="url(#p40d83e53ae)" style="fill: #087f83"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 223.237098 222.06 
+L 259.379755 222.06 
+L 259.379755 147.620012 
+L 223.237098 147.620012 
+z
+" clip-path="url(#p40d83e53ae)" style="fill: #087f83"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 336.182902 222.06 
+L 372.325559 222.06 
+L 372.325559 71.073811 
+L 336.182902 71.073811 
+z
+" clip-path="url(#p40d83e53ae)" style="fill: #087f83"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 449.128706 222.06 
+L 485.271364 222.06 
+L 485.271364 159.740164 
+L 449.128706 159.740164 
+z
+" clip-path="url(#p40d83e53ae)" style="fill: #087f83"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 53.5925 222.06 
+L 53.5925 8.64 
+" style="fill: none; stroke: #cbd6dc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 53.5925 222.06 
+L 505.8275 222.06 
+" style="fill: none; stroke: #cbd6dc; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'Montserrat'; text-anchor: middle; fill: #193544" x="92.219965" y="32.229319" transform="rotate(-0 92.219965 32.229319)">0.967</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'Montserrat'; text-anchor: middle; fill: #193544" x="205.165769" y="123.515159" transform="rotate(-0 205.165769 123.515159)">0.483</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9px; font-family: 'Montserrat'; text-anchor: middle; fill: #193544" x="318.111573" y="63.707195" transform="rotate(-0 318.111573 63.707195)">0.800</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'Montserrat'; text-anchor: middle; fill: #193544" x="431.057378" y="136.10631" transform="rotate(-0 431.057378 136.10631)">0.417</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9px; font-family: 'Montserrat'; text-anchor: middle; fill: #193544" x="128.362622" y="32.229319" transform="rotate(-0 128.362622 32.229319)">0.967</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9px; font-family: 'Montserrat'; text-anchor: middle; fill: #193544" x="241.308427" y="140.361012" transform="rotate(-0 241.308427 140.361012)">0.394</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9px; font-family: 'Montserrat'; text-anchor: middle; fill: #193544" x="354.254231" y="63.814811" transform="rotate(-0 354.254231 63.814811)">0.799</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9px; font-family: 'Montserrat'; text-anchor: middle; fill: #193544" x="467.200035" y="152.481164" transform="rotate(-0 467.200035 152.481164)">0.330</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_13">
+     <path d="M 328.14 27.32 
+L 348.14 27.32 
+L 348.14 20.32 
+L 328.14 20.32 
+z
+" style="fill: #617482"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: start; fill: #193544" x="356.14" y="27.32" transform="rotate(-0 356.14 27.32)">Exactitud</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 423.829062 27.32 
+L 443.829062 27.32 
+L 443.829062 20.32 
+L 423.829062 20.32 
+z
+" style="fill: #087f83"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 10px; font-family: 'Montserrat'; text-anchor: start; fill: #193544" x="451.829062" y="27.32" transform="rotate(-0 451.829062 27.32)">F1 macro</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p40d83e53ae">
+   <rect x="53.5925" y="8.64" width="452.235" height="213.42"/>
+  </clipPath>
+ </defs>
+</svg>

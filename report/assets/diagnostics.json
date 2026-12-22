@@ -1,0 +1,1214 @@
+{
+  "with_context": {
+    "n": 60,
+    "accuracy": 0.9666666666666667,
+    "macro_f1": 0.9666666666666667,
+    "confusion_matrix": [
+      [
+        19,
+        1,
+        0
+      ],
+      [
+        1,
+        19,
+        0
+      ],
+      [
+        0,
+        0,
+        20
+      ]
+    ],
+    "brier": 0.03478010339695329,
+    "ece": 0.020693148175875267,
+    "bin_count": 5,
+    "bins": [
+      {
+        "low": 0.0,
+        "high": 0.2,
+        "n": 0,
+        "confidence": null,
+        "accuracy": null
+      },
+      {
+        "low": 0.2,
+        "high": 0.4,
+        "n": 0,
+        "confidence": null,
+        "accuracy": null
+      },
+      {
+        "low": 0.4,
+        "high": 0.6,
+        "n": 1,
+        "confidence": 0.4619870185852051,
+        "accuracy": 0.0
+      },
+      {
+        "low": 0.6,
+        "high": 0.8,
+        "n": 0,
+        "confidence": null,
+        "accuracy": null
+      },
+      {
+        "low": 0.8,
+        "high": 1.0,
+        "n": 59,
+        "confidence": 0.9962644385079206,
+        "accuracy": 0.9830508474576272
+      }
+    ],
+    "observations": [
+      {
+        "id": "S002-01",
+        "group_id": "S002",
+        "gold": "ambiguous",
+        "predicted": "clear",
+        "confidence": 0.8419947624206543,
+        "correct": 0
+      },
+      {
+        "id": "S002-02",
+        "group_id": "S002",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.9846738576889038,
+        "correct": 1
+      },
+      {
+        "id": "S002-03",
+        "group_id": "S002",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.9996944665908813,
+        "correct": 1
+      },
+      {
+        "id": "S002-04",
+        "group_id": "S002",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.9997496008872986,
+        "correct": 1
+      },
+      {
+        "id": "S002-05",
+        "group_id": "S002",
+        "gold": "clear",
+        "predicted": "ambiguous",
+        "confidence": 0.4619870185852051,
+        "correct": 0
+      },
+      {
+        "id": "S002-06",
+        "group_id": "S002",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.9997326731681824,
+        "correct": 1
+      },
+      {
+        "id": "S007-01",
+        "group_id": "S007",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.9978150129318237,
+        "correct": 1
+      },
+      {
+        "id": "S007-02",
+        "group_id": "S007",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.9988760352134705,
+        "correct": 1
+      },
+      {
+        "id": "S007-03",
+        "group_id": "S007",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.9991260170936584,
+        "correct": 1
+      },
+      {
+        "id": "S007-04",
+        "group_id": "S007",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.9993991851806641,
+        "correct": 1
+      },
+      {
+        "id": "S007-05",
+        "group_id": "S007",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.9997357726097107,
+        "correct": 1
+      },
+      {
+        "id": "S007-06",
+        "group_id": "S007",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.9995725750923157,
+        "correct": 1
+      },
+      {
+        "id": "S008-01",
+        "group_id": "S008",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.9992243051528931,
+        "correct": 1
+      },
+      {
+        "id": "S008-02",
+        "group_id": "S008",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.9997299313545227,
+        "correct": 1
+      },
+      {
+        "id": "S008-03",
+        "group_id": "S008",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.9989732503890991,
+        "correct": 1
+      },
+      {
+        "id": "S008-04",
+        "group_id": "S008",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.9997209906578064,
+        "correct": 1
+      },
+      {
+        "id": "S008-05",
+        "group_id": "S008",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.9997567534446716,
+        "correct": 1
+      },
+      {
+        "id": "S008-06",
+        "group_id": "S008",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.999727189540863,
+        "correct": 1
+      },
+      {
+        "id": "S009-01",
+        "group_id": "S009",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.9994530081748962,
+        "correct": 1
+      },
+      {
+        "id": "S009-02",
+        "group_id": "S009",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.9996964931488037,
+        "correct": 1
+      },
+      {
+        "id": "S009-03",
+        "group_id": "S009",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.9942275285720825,
+        "correct": 1
+      },
+      {
+        "id": "S009-04",
+        "group_id": "S009",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.9919778108596802,
+        "correct": 1
+      },
+      {
+        "id": "S009-05",
+        "group_id": "S009",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.9997928738594055,
+        "correct": 1
+      },
+      {
+        "id": "S009-06",
+        "group_id": "S009",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.999552309513092,
+        "correct": 1
+      },
+      {
+        "id": "S015-01",
+        "group_id": "S015",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.9997342228889465,
+        "correct": 1
+      },
+      {
+        "id": "S015-02",
+        "group_id": "S015",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.9998027682304382,
+        "correct": 1
+      },
+      {
+        "id": "S015-03",
+        "group_id": "S015",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.9996160268783569,
+        "correct": 1
+      },
+      {
+        "id": "S015-04",
+        "group_id": "S015",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.999610960483551,
+        "correct": 1
+      },
+      {
+        "id": "S015-05",
+        "group_id": "S015",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.9997513890266418,
+        "correct": 1
+      },
+      {
+        "id": "S015-06",
+        "group_id": "S015",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.9995443224906921,
+        "correct": 1
+      },
+      {
+        "id": "S016-01",
+        "group_id": "S016",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.9996100068092346,
+        "correct": 1
+      },
+      {
+        "id": "S016-02",
+        "group_id": "S016",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.99972003698349,
+        "correct": 1
+      },
+      {
+        "id": "S016-03",
+        "group_id": "S016",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.9996292591094971,
+        "correct": 1
+      },
+      {
+        "id": "S016-04",
+        "group_id": "S016",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.9997397065162659,
+        "correct": 1
+      },
+      {
+        "id": "S016-05",
+        "group_id": "S016",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.999653697013855,
+        "correct": 1
+      },
+      {
+        "id": "S016-06",
+        "group_id": "S016",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.9992631077766418,
+        "correct": 1
+      },
+      {
+        "id": "S018-01",
+        "group_id": "S018",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.9987087249755859,
+        "correct": 1
+      },
+      {
+        "id": "S018-02",
+        "group_id": "S018",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.9995412826538086,
+        "correct": 1
+      },
+      {
+        "id": "S018-03",
+        "group_id": "S018",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.9992778897285461,
+        "correct": 1
+      },
+      {
+        "id": "S018-04",
+        "group_id": "S018",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.9997063279151917,
+        "correct": 1
+      },
+      {
+        "id": "S018-05",
+        "group_id": "S018",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.9995713829994202,
+        "correct": 1
+      },
+      {
+        "id": "S018-06",
+        "group_id": "S018",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.9996277093887329,
+        "correct": 1
+      },
+      {
+        "id": "S041-01",
+        "group_id": "S041",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.9993091821670532,
+        "correct": 1
+      },
+      {
+        "id": "S041-02",
+        "group_id": "S041",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.9996864795684814,
+        "correct": 1
+      },
+      {
+        "id": "S041-03",
+        "group_id": "S041",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.998572826385498,
+        "correct": 1
+      },
+      {
+        "id": "S041-04",
+        "group_id": "S041",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.998598039150238,
+        "correct": 1
+      },
+      {
+        "id": "S041-05",
+        "group_id": "S041",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.999707043170929,
+        "correct": 1
+      },
+      {
+        "id": "S041-06",
+        "group_id": "S041",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.9997469782829285,
+        "correct": 1
+      },
+      {
+        "id": "S048-01",
+        "group_id": "S048",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.998432457447052,
+        "correct": 1
+      },
+      {
+        "id": "S048-02",
+        "group_id": "S048",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.9994947910308838,
+        "correct": 1
+      },
+      {
+        "id": "S048-03",
+        "group_id": "S048",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.9995019435882568,
+        "correct": 1
+      },
+      {
+        "id": "S048-04",
+        "group_id": "S048",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.9996408224105835,
+        "correct": 1
+      },
+      {
+        "id": "S048-05",
+        "group_id": "S048",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.9996976852416992,
+        "correct": 1
+      },
+      {
+        "id": "S048-06",
+        "group_id": "S048",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.9996786117553711,
+        "correct": 1
+      },
+      {
+        "id": "S057-01",
+        "group_id": "S057",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.9969305396080017,
+        "correct": 1
+      },
+      {
+        "id": "S057-02",
+        "group_id": "S057",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "confidence": 0.9993313550949097,
+        "correct": 1
+      },
+      {
+        "id": "S057-03",
+        "group_id": "S057",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.9993213415145874,
+        "correct": 1
+      },
+      {
+        "id": "S057-04",
+        "group_id": "S057",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.9984875917434692,
+        "correct": 1
+      },
+      {
+        "id": "S057-05",
+        "group_id": "S057",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.9993926286697388,
+        "correct": 1
+      },
+      {
+        "id": "S057-06",
+        "group_id": "S057",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.9997603297233582,
+        "correct": 1
+      }
+    ],
+    "groups": [
+      {
+        "id": "S002",
+        "n": 6,
+        "correct": 4,
+        "accuracy": 0.6666666666666666
+      },
+      {
+        "id": "S007",
+        "n": 6,
+        "correct": 6,
+        "accuracy": 1.0
+      },
+      {
+        "id": "S008",
+        "n": 6,
+        "correct": 6,
+        "accuracy": 1.0
+      },
+      {
+        "id": "S009",
+        "n": 6,
+        "correct": 6,
+        "accuracy": 1.0
+      },
+      {
+        "id": "S015",
+        "n": 6,
+        "correct": 6,
+        "accuracy": 1.0
+      },
+      {
+        "id": "S016",
+        "n": 6,
+        "correct": 6,
+        "accuracy": 1.0
+      },
+      {
+        "id": "S018",
+        "n": 6,
+        "correct": 6,
+        "accuracy": 1.0
+      },
+      {
+        "id": "S041",
+        "n": 6,
+        "correct": 6,
+        "accuracy": 1.0
+      },
+      {
+        "id": "S048",
+        "n": 6,
+        "correct": 6,
+        "accuracy": 1.0
+      },
+      {
+        "id": "S057",
+        "n": 6,
+        "correct": 6,
+        "accuracy": 1.0
+      }
+    ]
+  },
+  "without_context": {
+    "n": 60,
+    "accuracy": 0.48333333333333334,
+    "macro_f1": 0.3941391941391941,
+    "confusion_matrix": [
+      [
+        11,
+        0,
+        9
+      ],
+      [
+        2,
+        0,
+        18
+      ],
+      [
+        2,
+        0,
+        18
+      ]
+    ],
+    "brier": 0.5757049752584209,
+    "ece": 0.026312287151813496,
+    "bin_count": 5,
+    "bins": [
+      {
+        "low": 0.0,
+        "high": 0.2,
+        "n": 0,
+        "confidence": null,
+        "accuracy": null
+      },
+      {
+        "low": 0.2,
+        "high": 0.4,
+        "n": 10,
+        "confidence": 0.37452836334705353,
+        "accuracy": 0.4
+      },
+      {
+        "low": 0.4,
+        "high": 0.6,
+        "n": 44,
+        "confidence": 0.4305801120671359,
+        "accuracy": 0.4318181818181818
+      },
+      {
+        "low": 0.6,
+        "high": 0.8,
+        "n": 2,
+        "confidence": 0.7011967301368713,
+        "accuracy": 1.0
+      },
+      {
+        "low": 0.8,
+        "high": 1.0,
+        "n": 4,
+        "confidence": 0.832015186548233,
+        "accuracy": 1.0
+      }
+    ],
+    "observations": [
+      {
+        "id": "S002-01",
+        "group_id": "S002",
+        "gold": "ambiguous",
+        "predicted": "incomplete",
+        "confidence": 0.4233384132385254,
+        "correct": 0
+      },
+      {
+        "id": "S002-02",
+        "group_id": "S002",
+        "gold": "ambiguous",
+        "predicted": "incomplete",
+        "confidence": 0.4233384132385254,
+        "correct": 0
+      },
+      {
+        "id": "S002-03",
+        "group_id": "S002",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.4233384132385254,
+        "correct": 1
+      },
+      {
+        "id": "S002-04",
+        "group_id": "S002",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.4233384132385254,
+        "correct": 1
+      },
+      {
+        "id": "S002-05",
+        "group_id": "S002",
+        "gold": "clear",
+        "predicted": "incomplete",
+        "confidence": 0.4233384132385254,
+        "correct": 0
+      },
+      {
+        "id": "S002-06",
+        "group_id": "S002",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.45813846588134766,
+        "correct": 1
+      },
+      {
+        "id": "S007-01",
+        "group_id": "S007",
+        "gold": "ambiguous",
+        "predicted": "incomplete",
+        "confidence": 0.36870077252388,
+        "correct": 0
+      },
+      {
+        "id": "S007-02",
+        "group_id": "S007",
+        "gold": "ambiguous",
+        "predicted": "incomplete",
+        "confidence": 0.36870077252388,
+        "correct": 0
+      },
+      {
+        "id": "S007-03",
+        "group_id": "S007",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.36870077252388,
+        "correct": 1
+      },
+      {
+        "id": "S007-04",
+        "group_id": "S007",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.36870077252388,
+        "correct": 1
+      },
+      {
+        "id": "S007-05",
+        "group_id": "S007",
+        "gold": "clear",
+        "predicted": "incomplete",
+        "confidence": 0.36870077252388,
+        "correct": 0
+      },
+      {
+        "id": "S007-06",
+        "group_id": "S007",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.5313925743103027,
+        "correct": 1
+      },
+      {
+        "id": "S008-01",
+        "group_id": "S008",
+        "gold": "ambiguous",
+        "predicted": "incomplete",
+        "confidence": 0.38035595417022705,
+        "correct": 0
+      },
+      {
+        "id": "S008-02",
+        "group_id": "S008",
+        "gold": "ambiguous",
+        "predicted": "incomplete",
+        "confidence": 0.38035595417022705,
+        "correct": 0
+      },
+      {
+        "id": "S008-03",
+        "group_id": "S008",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.38035595417022705,
+        "correct": 1
+      },
+      {
+        "id": "S008-04",
+        "group_id": "S008",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.38035595417022705,
+        "correct": 1
+      },
+      {
+        "id": "S008-05",
+        "group_id": "S008",
+        "gold": "clear",
+        "predicted": "incomplete",
+        "confidence": 0.38035595417022705,
+        "correct": 0
+      },
+      {
+        "id": "S008-06",
+        "group_id": "S008",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.4636788070201874,
+        "correct": 1
+      },
+      {
+        "id": "S009-01",
+        "group_id": "S009",
+        "gold": "ambiguous",
+        "predicted": "incomplete",
+        "confidence": 0.41863763332366943,
+        "correct": 0
+      },
+      {
+        "id": "S009-02",
+        "group_id": "S009",
+        "gold": "ambiguous",
+        "predicted": "incomplete",
+        "confidence": 0.41863763332366943,
+        "correct": 0
+      },
+      {
+        "id": "S009-03",
+        "group_id": "S009",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.41863763332366943,
+        "correct": 1
+      },
+      {
+        "id": "S009-04",
+        "group_id": "S009",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.41863763332366943,
+        "correct": 1
+      },
+      {
+        "id": "S009-05",
+        "group_id": "S009",
+        "gold": "clear",
+        "predicted": "incomplete",
+        "confidence": 0.41863763332366943,
+        "correct": 0
+      },
+      {
+        "id": "S009-06",
+        "group_id": "S009",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.8249855041503906,
+        "correct": 1
+      },
+      {
+        "id": "S015-01",
+        "group_id": "S015",
+        "gold": "ambiguous",
+        "predicted": "incomplete",
+        "confidence": 0.4135994613170624,
+        "correct": 0
+      },
+      {
+        "id": "S015-02",
+        "group_id": "S015",
+        "gold": "ambiguous",
+        "predicted": "incomplete",
+        "confidence": 0.4135994613170624,
+        "correct": 0
+      },
+      {
+        "id": "S015-03",
+        "group_id": "S015",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.4135994613170624,
+        "correct": 1
+      },
+      {
+        "id": "S015-04",
+        "group_id": "S015",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.4135994613170624,
+        "correct": 1
+      },
+      {
+        "id": "S015-05",
+        "group_id": "S015",
+        "gold": "clear",
+        "predicted": "incomplete",
+        "confidence": 0.4135994613170624,
+        "correct": 0
+      },
+      {
+        "id": "S015-06",
+        "group_id": "S015",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.6932682394981384,
+        "correct": 1
+      },
+      {
+        "id": "S016-01",
+        "group_id": "S016",
+        "gold": "ambiguous",
+        "predicted": "clear",
+        "confidence": 0.4008413553237915,
+        "correct": 0
+      },
+      {
+        "id": "S016-02",
+        "group_id": "S016",
+        "gold": "ambiguous",
+        "predicted": "clear",
+        "confidence": 0.4008413553237915,
+        "correct": 0
+      },
+      {
+        "id": "S016-03",
+        "group_id": "S016",
+        "gold": "incomplete",
+        "predicted": "clear",
+        "confidence": 0.4008413553237915,
+        "correct": 0
+      },
+      {
+        "id": "S016-04",
+        "group_id": "S016",
+        "gold": "incomplete",
+        "predicted": "clear",
+        "confidence": 0.4008413553237915,
+        "correct": 0
+      },
+      {
+        "id": "S016-05",
+        "group_id": "S016",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.4008413553237915,
+        "correct": 1
+      },
+      {
+        "id": "S016-06",
+        "group_id": "S016",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.8021196126937866,
+        "correct": 1
+      },
+      {
+        "id": "S018-01",
+        "group_id": "S018",
+        "gold": "ambiguous",
+        "predicted": "incomplete",
+        "confidence": 0.42449334263801575,
+        "correct": 0
+      },
+      {
+        "id": "S018-02",
+        "group_id": "S018",
+        "gold": "ambiguous",
+        "predicted": "incomplete",
+        "confidence": 0.42449334263801575,
+        "correct": 0
+      },
+      {
+        "id": "S018-03",
+        "group_id": "S018",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.42449334263801575,
+        "correct": 1
+      },
+      {
+        "id": "S018-04",
+        "group_id": "S018",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.42449334263801575,
+        "correct": 1
+      },
+      {
+        "id": "S018-05",
+        "group_id": "S018",
+        "gold": "clear",
+        "predicted": "incomplete",
+        "confidence": 0.42449334263801575,
+        "correct": 0
+      },
+      {
+        "id": "S018-06",
+        "group_id": "S018",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.7091252207756042,
+        "correct": 1
+      },
+      {
+        "id": "S041-01",
+        "group_id": "S041",
+        "gold": "ambiguous",
+        "predicted": "incomplete",
+        "confidence": 0.44779548048973083,
+        "correct": 0
+      },
+      {
+        "id": "S041-02",
+        "group_id": "S041",
+        "gold": "ambiguous",
+        "predicted": "incomplete",
+        "confidence": 0.44779548048973083,
+        "correct": 0
+      },
+      {
+        "id": "S041-03",
+        "group_id": "S041",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.44779548048973083,
+        "correct": 1
+      },
+      {
+        "id": "S041-04",
+        "group_id": "S041",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.44779548048973083,
+        "correct": 1
+      },
+      {
+        "id": "S041-05",
+        "group_id": "S041",
+        "gold": "clear",
+        "predicted": "incomplete",
+        "confidence": 0.44779548048973083,
+        "correct": 0
+      },
+      {
+        "id": "S041-06",
+        "group_id": "S041",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.8047001361846924,
+        "correct": 1
+      },
+      {
+        "id": "S048-01",
+        "group_id": "S048",
+        "gold": "ambiguous",
+        "predicted": "incomplete",
+        "confidence": 0.45589548349380493,
+        "correct": 0
+      },
+      {
+        "id": "S048-02",
+        "group_id": "S048",
+        "gold": "ambiguous",
+        "predicted": "incomplete",
+        "confidence": 0.45589548349380493,
+        "correct": 0
+      },
+      {
+        "id": "S048-03",
+        "group_id": "S048",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.45589548349380493,
+        "correct": 1
+      },
+      {
+        "id": "S048-04",
+        "group_id": "S048",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.45589548349380493,
+        "correct": 1
+      },
+      {
+        "id": "S048-05",
+        "group_id": "S048",
+        "gold": "clear",
+        "predicted": "incomplete",
+        "confidence": 0.45589548349380493,
+        "correct": 0
+      },
+      {
+        "id": "S048-06",
+        "group_id": "S048",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.5057255029678345,
+        "correct": 1
+      },
+      {
+        "id": "S057-01",
+        "group_id": "S057",
+        "gold": "ambiguous",
+        "predicted": "incomplete",
+        "confidence": 0.41271674633026123,
+        "correct": 0
+      },
+      {
+        "id": "S057-02",
+        "group_id": "S057",
+        "gold": "ambiguous",
+        "predicted": "incomplete",
+        "confidence": 0.41271674633026123,
+        "correct": 0
+      },
+      {
+        "id": "S057-03",
+        "group_id": "S057",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.41271674633026123,
+        "correct": 1
+      },
+      {
+        "id": "S057-04",
+        "group_id": "S057",
+        "gold": "incomplete",
+        "predicted": "incomplete",
+        "confidence": 0.41271674633026123,
+        "correct": 1
+      },
+      {
+        "id": "S057-05",
+        "group_id": "S057",
+        "gold": "clear",
+        "predicted": "incomplete",
+        "confidence": 0.41271674633026123,
+        "correct": 0
+      },
+      {
+        "id": "S057-06",
+        "group_id": "S057",
+        "gold": "clear",
+        "predicted": "clear",
+        "confidence": 0.8962554931640625,
+        "correct": 1
+      }
+    ],
+    "groups": [
+      {
+        "id": "S002",
+        "n": 6,
+        "correct": 3,
+        "accuracy": 0.5
+      },
+      {
+        "id": "S007",
+        "n": 6,
+        "correct": 3,
+        "accuracy": 0.5
+      },
+      {
+        "id": "S008",
+        "n": 6,
+        "correct": 3,
+        "accuracy": 0.5
+      },
+      {
+        "id": "S009",
+        "n": 6,
+        "correct": 3,
+        "accuracy": 0.5
+      },
+      {
+        "id": "S015",
+        "n": 6,
+        "correct": 3,
+        "accuracy": 0.5
+      },
+      {
+        "id": "S016",
+        "n": 6,
+        "correct": 2,
+        "accuracy": 0.3333333333333333
+      },
+      {
+        "id": "S018",
+        "n": 6,
+        "correct": 3,
+        "accuracy": 0.5
+      },
+      {
+        "id": "S041",
+        "n": 6,
+        "correct": 3,
+        "accuracy": 0.5
+      },
+      {
+        "id": "S048",
+        "n": 6,
+        "correct": 3,
+        "accuracy": 0.5
+      },
+      {
+        "id": "S057",
+        "n": 6,
+        "correct": 3,
+        "accuracy": 0.5
+      }
+    ]
+  }
+}

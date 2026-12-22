@@ -1,0 +1,19 @@
+$ .venv/bin/python -m entre_lineas predict --instruction 'Documente los errores del sistema señalado.' --context 'Las pruebas se ejecutarán en el laboratorio de informática.' --device cpu --explain
+{
+  "prediction": "incomplete",
+  "probabilities": {
+    "clear": 0.00022691817139275372,
+    "ambiguous": 7.862406346248463e-05,
+    "incomplete": 0.9996944665908813
+  },
+  "warning": "Experimental synthetic-corpus model. Scores are uncalibrated; a human must review the instruction.",
+  "context_used": true,
+  "candidate_span": {
+    "text": "sistema señalado.",
+    "start": 26,
+    "end": 43,
+    "score_drop": 3.8623809814453125e-05,
+    "method": "two_word_occlusion",
+    "caveat": "Sensitivity cue, not a validated explanation or trained span detector."
+  }
+}

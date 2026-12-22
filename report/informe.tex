@@ -1,0 +1,138 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[spanish,es-nodecimaldot,es-tabla]{babel}
+\usepackage{fontspec}
+\setmainfont{Montserrat}[Path=fonts/,UprightFont=Montserrat-Regular.otf,BoldFont=Montserrat-Bold.otf,ItalicFont=Montserrat-Italic.otf,BoldItalicFont=Montserrat-BoldItalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\usepackage[margin=2.05cm,headheight=16pt,headsep=8mm]{geometry}
+\usepackage{xcolor,graphicx,booktabs,tabularx,amsmath,enumitem,titlesec,fancyhdr,fvextra,float,caption}
+\usepackage[hidelinks]{hyperref}
+\definecolor{Ink}{HTML}{193544}\definecolor{Accent}{HTML}{087F83}\definecolor{Soft}{HTML}{EDF4F5}\definecolor{Muted}{HTML}{617482}
+\hypersetup{pdfauthor={Rendo Alfonte Tarqui},pdftitle={Entre líneas: auditoría contextual de consignas académicas con BERT},pdflang={es-PE}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.18}
+\setlist{leftmargin=5mm,itemsep=2pt,topsep=3pt}
+\titleformat{\section}{\Large\bfseries\color{Ink}}{\thesection.}{.5em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{Ink}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{10pt}\titlespacing*{\subsection}{0pt}{10pt}{4pt}
+\captionsetup{font=small,labelfont={bf,color=Accent},labelsep=period,justification=raggedright,singlelinecheck=false,skip=5pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\color{Muted}Procesamiento de Lenguaje Natural}\fancyhead[R]{\footnotesize\color{Muted}Entre líneas / Informe de proyecto}
+\fancyfoot[L]{\footnotesize\color{Muted}Rendo Alfonte Tarqui}\fancyfoot[R]{\small\thepage}
+\newcommand{\note}[1]{\par\noindent\colorbox{Soft}{\parbox{\dimexpr\linewidth-2\fboxsep}{\small #1}}\par}
+\newcommand{\casebox}[2]{\par\vspace{2pt}\begin{minipage}{\linewidth}\textbf{\color{Accent}#1}\par\small #2\end{minipage}\par\vspace{2pt}}
+\newcommand{\researchfigure}[4]{\begin{figure}[H]\centering\IfFileExists{assets/#1.pdf}{\includegraphics[width=#4\linewidth]{assets/#1.pdf}}{\fbox{\parbox{.9\linewidth}{Visualización no disponible en esta versión preliminar.}}}\caption{#2}\label{#3}\end{figure}}
+\begin{document}
+\begin{titlepage}\thispagestyle{empty}
+{\small\bfseries\color{Accent}PROYECTO DE PROCESAMIENTO DE LENGUAJE NATURAL}\par
+\vspace{5mm}{\color{Accent}\rule{\linewidth}{1pt}}
+\vspace{21mm}
+{\fontsize{39}{44}\selectfont\bfseries\color{Ink}Entre líneas}\par
+\vspace{5mm}
+{\raggedright\LARGE Auditoría contextual de consignas académicas con BERT\par}
+\vspace{10mm}
+{\large\color{Muted}De una instrucción aislada a una evaluación con contexto}\par
+\vspace{11mm}
+\note{\input{status.tex}}
+\vspace{9mm}
+\begin{tabularx}{\linewidth}{@{}XXX@{}}
+{\LARGE\bfseries\color{Accent}60} & {\LARGE\bfseries\color{Accent}3} & {\LARGE\bfseries\color{Accent}4} \\
+Escenarios construidos & Clases operacionales & Condiciones comparadas
+\end{tabularx}
+\vfill
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}p{29mm}X@{}}
+Estudiante & Rendo Alfonte Tarqui \\[3.5mm]
+Docente & Ing. Ubaldo Allca Mamani \\[3.5mm]
+Asignatura & Procesamiento de Lenguaje Natural \\[3.5mm]
+Semestre & IX \\[3.5mm]
+Año & 2026 \\[3.5mm]
+Repositorio & \url{https://github.com/ForLess01/entre-lineas-bert}
+\end{tabularx}\par
+\vspace{8mm}
+\parbox{\linewidth}{\small\color{Muted}Corpus construido con asistencia de IA. Sin validación independiente en aulas. No se afirma una nueva arquitectura ni novedad mundial.}
+\end{titlepage}
+\setcounter{page}{1}
+
+\section{Problema: una frase no siempre basta}
+Una consigna puede parecer comprensible y admitir decisiones incompatibles sobre el documento, criterio o procedimiento solicitado. El contexto puede resolver una referencia que la frase aislada no permite interpretar. Este proyecto estudia esa dependencia informativa, en lugar de clasificar sentimientos o temas.
+
+\note{\textbf{Pregunta de investigación.} ¿El contexto disponible mejora la distinción entre consignas claras, ambiguas e incompletas mediante un BERT en español, dentro de un corpus controlado?}
+
+La Figura~\ref{fig:context} representa la idea central. Se mantiene la instrucción y se modifica únicamente el contexto relevante para su interpretación. Las etiquetas son anotaciones bajo una política escrita, no opiniones del modelo acerca de un docente.
+\researchfigure{context_storyboard}{Ejemplo construido S001: la instrucción es la misma, pero el texto disponible permite una elección, varias candidatas o ninguna identificación suficiente. La figura ilustra etiquetas de referencia; no afirma que las tres sean predicciones correctas del modelo.}{fig:context}{1.0}
+
+\subsection*{Aporte y alcance}
+El objetivo es ofrecer un prototipo reproducible: datos documentados, dos ajustes de BETO, una referencia léxica, evaluación por escenarios y predicción local. No califica estudiantes ni establece la intención de quien redactó la consigna. El código fuente completo, el corpus, las pruebas automatizadas, la interfaz web local y las instrucciones para reproducir los checkpoints de BETO están disponibles en \url{https://github.com/ForLess01/entre-lineas-bert}.
+
+La detección de ambigüedad tiene antecedentes. TAPHSIR analiza referencias anafóricas en requisitos de software con una solución híbrida que incorpora una variante de BERT~\cite{taphsir}. La propuesta aquí es el experimento contextual en consignas académicas en español, no una técnica inédita de detección.
+
+\newpage\section{Qué hace BERT dentro del proyecto}
+BERT es un codificador Transformer bidireccional: cada token puede atender a posiciones anteriores y posteriores~\cite{bert}. Se utiliza \textbf{BETO cased}, preentrenado en español con enmascaramiento de palabras completas~\cite{beto}; no se repite su preentrenamiento.
+\researchfigure{bert_architecture}{Arquitectura conceptual basada en la configuración real de BETO: 12 capas, dimensión 768, 12 cabezas y FFN de dimensión interna 3072. Se congelan las primeras diez capas y se ajustan las últimas dos, el pooler y la cabeza de clasificación. No son mapas de atención medidos.}{fig:bert}{1.0}
+La entrada de la Figura~\ref{fig:bert} combina embeddings de token, posición y segmento. El tokenizador publicado conserva mayúsculas y divide en subpalabras. No se eliminan negaciones ni palabras funcionales que pueden cambiar una referencia.
+
+La autoatención se expresa como $\operatorname{softmax}(QK^{\mathsf T}/\sqrt{d_k})V$. El vector final de \texttt{[CLS]} pasa por el pooler y un clasificador de tres salidas: $p(y\mid x,c)=\operatorname{softmax}(Wh+b)$. El ajuste supervisado minimiza entropía cruzada; no genera texto libre ni una corrección automática.
+
+\newpage\section{Datos y política de anotación}
+Se construyeron con asistencia de IA \textbf{360 ejemplos a partir de 60 escenarios}. No son tareas recolectadas de universidades ni etiquetas verificadas por personas anotadoras independientes. Cada escenario produce dos variantes ambiguas, dos incompletas, una resuelta por contexto y una corrección autosuficiente.
+\researchfigure{group_split}{Separación por escenario, no por fila. Las seis variantes relacionadas permanecen en una única partición. El reparto con semilla 42 reduce filtraciones directas, pero no elimina semejanzas de estilo o plantillas compartidas.}{fig:split}{1.0}
+\begin{tabularx}{\linewidth}{@{}>{\bfseries}p{24mm}X@{}}\toprule
+Clase & Criterio operacional \\\midrule
+Clara & El texto determina el referente o criterio necesario para ejecutar la operación. \\
+Ambigua & Hay al menos dos interpretaciones materialmente diferentes y no se elige una. \\
+Incompleta & Falta un referente o criterio esencial, sin suficientes candidatas para ejecutar la operación. \\\bottomrule
+\end{tabularx}
+
+Si existen alternativas explícitas, se prioriza ambigua. No basta omitir un detalle opcional para declarar incompleta una consigna. La frontera sigue siendo una convención experimental, no una verdad lingüística universal.
+
+La Figura~\ref{fig:split} deja veinte ejemplos por clase en validación y prueba. Los identificadores, justificaciones, correcciones y fragmentos anotados son metadatos; \textbf{solo instrucción y contexto entran al modelo}. Las segundas variantes problemáticas añaden información logística irrelevante y no son observaciones independientes.
+
+\newpage\section{Experimento y controles}
+Se comparan BETO con contexto, BETO sin contexto y TF-IDF más regresión logística en ambas condiciones. La referencia léxica sirve para detectar si palabras superficiales bastan para resolver el corpus. Su vocabulario y sus parámetros se ajustan solo con entrenamiento.
+
+\begin{tabularx}{\linewidth}{@{}p{.43\linewidth}X@{}}\toprule
+Decisión & Configuración fija \\\midrule
+Pesos de partida & BETO cased, una revisión inmutable para ambos ajustes \\
+Semilla / épocas & 42 / cinco por condición \\
+Lote / longitud máxima & 8 / 128 tokens \\
+Optimizador / tasa de aprendizaje & AdamW / $5\times10^{-5}$ \\
+Decaimiento / recorte del gradiente & 0.01 / 1.0 \\
+Parámetros ajustados & Últimas dos capas, pooler y clasificador \\
+Selección del checkpoint & Mayor F1 macro en validación; empate por menor pérdida \\
+Evaluación final & Prueba reservada después de elegir la época \\\bottomrule
+\end{tabularx}
+
+\subsection*{Qué mide cada comprobación}
+\begin{enumerate}
+\item \textbf{Exactitud y F1 macro.} La exactitud cuenta aciertos globales; el F1 macro promedia el F1 de las tres clases sin ponderar por frecuencia. Se complementan con precisión, exhaustividad y matrices de confusión.
+\item \textbf{Contrastes.} Para una misma instrucción con etiquetas distintas según el contexto, un par cuenta como correcto únicamente si ambas decisiones son correctas.
+\item \textbf{Incertidumbre por escenario.} Se realizan 2,000 remuestreos emparejados de los diez escenarios para la diferencia de exactitud. No se tratan sesenta variantes como sesenta situaciones independientes.
+\item \textbf{Trazabilidad.} El corpus conserva su SHA-256, y la ejecución registra versiones, dispositivo, revisión del modelo, historial, predicciones y métricas. Se rechaza sobrescribir una ejecución existente.
+\end{enumerate}
+
+\note{\textbf{Sin reajuste sobre la prueba.} No se cambiaron datos, etiquetas, partición, semilla ni hiperparámetros después de observar los resultados. Los diagnósticos visuales adicionales describen las predicciones guardadas; no entrenan un modelo nuevo.}
+
+La inferencia recarga pesos locales y rechaza entradas demasiado largas en lugar de recortarlas en silencio. Las pruebas con un BERT diminuto aleatorio validan el circuito de software, no la eficacia del BETO evaluado.
+
+\newpage
+\input{results_section.tex}
+
+\newpage\section{Conclusiones y límites de uso}
+\ifdefined\measuredconclusion\measuredconclusion\else La evaluación experimental permanece pendiente.\fi{} El resultado responde a una pregunta controlada con un conjunto pequeño y una sola semilla; no permite afirmar que el sistema entienda cualquier consigna académica.
+
+La originalidad del proyecto reside en su diseño contextual, su separación por escenarios y su análisis reproducible. Una interfaz o un gráfico más pulido no añade validación científica: persisten plantillas compartidas, etiquetas estipuladas y un techo de la condición ciega impuesto por construcción.
+
+\subsection*{Antes de usarlo fuera del experimento}
+\begin{itemize}
+\item Obtener consignas auténticas con autorización de uso y sin datos personales.
+\item Definir el manual de anotación con docentes y estudiantes, usar al menos dos personas anotadoras, medir acuerdo y adjudicar discrepancias.
+\item Reservar cursos o instituciones completos para una prueba externa y estudiar errores antes de formular recomendaciones educativas.
+\item Evaluar calibración y robustez en esos datos; no sustituir ese trabajo por un umbral arbitrario de confianza.
+\end{itemize}
+\note{\textbf{Uso apropiado: apoyo experimental a la revisión.} No es un árbitro de claridad, un sistema de calificación ni evidencia para acusar a un docente de redactar mal una tarea. La revisión humana conserva la decisión.}
+
+\begin{thebibliography}{9}\footnotesize
+\bibitem{bert} Devlin, J., Chang, M.-W., Lee, K. y Toutanova, K. (2019). \emph{BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding}. NAACL-HLT. \url{https://aclanthology.org/N19-1423/}
+\bibitem{beto} Cañete, J. et al. (2020). \emph{Spanish Pre-Trained BERT Model and Evaluation}. PML4DC at ICLR. Modelo y advertencia de licencia: \url{https://huggingface.co/dccuchile/bert-base-spanish-wwm-cased}
+\bibitem{taphsir} Ezzini, S., Abualhaija, S., Arora, C. y Sabetzadeh, M. (2022). \emph{TAPHSIR: Towards AnaPHoric Ambiguity Detection and ReSolution In Requirements}. \url{https://arxiv.org/abs/2206.10227}
+\end{thebibliography}
+\end{document}
