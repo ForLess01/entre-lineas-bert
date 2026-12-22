@@ -111,7 +111,7 @@ def measured_section(summary, run, report):
               'python -m entre_lineas predict --checkpoint results/experiment/with_context/checkpoint --instruction "Documente los errores del sistema señalado." --context "El clasificador y el analizador aparecen señalados como sistemas que produjeron errores durante la prueba." --device cpu --explain',
               r'\end{Verbatim}',
               r'\subsection*{Lo que la sensibilidad sí permite afirmar}',
-              r'En S002-03, el modelo predice incompleta y el enmascaramiento señala «sistema señalado». La puntuación disminuye solo $3.86\times10^{-5}$. Es una señal muy débil: no constituye una explicación lingüística fiable ni una evaluación de localización de fragmentos. Las posiciones del texto fueron comprobadas en la ejecución real.',
+              r'En S002-03, el modelo predice incompleta y el enmascaramiento señala “sistema señalado”. La puntuación disminuye solo $3.86\times10^{-5}$. Es una señal muy débil: no constituye una explicación lingüística fiable ni una evaluación de localización de fragmentos. Las posiciones del texto fueron comprobadas en la ejecución real.',
               r'\note{\textbf{Sin filtración de anotaciones.} Las justificaciones, correcciones, fragmentos de referencia y etiquetas nunca entran al tokenizador. Para una consigna nueva, el sistema no dispone de una corrección humana de antemano.}']
     return lines
 

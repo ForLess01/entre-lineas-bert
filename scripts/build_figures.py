@@ -113,7 +113,7 @@ def render_context_storyboard(rows, output):
     candidates.sort(key=lambda r: LABELS.index(r['label']))
     fig, ax = plt.subplots(figsize=(7.2, 3.8)); ax.set(xlim=(0, 1), ylim=(0, 1)); ax.axis('off')
     ax.text(.02, .94, 'UNA MISMA INSTRUCCIÓN', fontsize=10, weight='bold', color=TEAL)
-    ax.text(.02, .81, '«' + candidates[0]['instruction'] + '»', fontsize=13, weight='bold')
+    ax.text(.02, .81, '"' + candidates[0]['instruction'] + '"', fontsize=13, weight='bold')
     colors = [TEAL, AMBER, MUTED]
     for j, row in enumerate(candidates):
         x = .02 + j * .33
